@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" id="vp" content="width=device-width, initial-scale=1">
+<title>Szamos Major katalógus</title>
+<meta name="claude:search" content="A Szamos | Major budapesti, XII. kerületi lakásprojekt katalógusa. Négy tetőtéri otthon adatai, árai, alaprajzai és látványtervei egy görgethető oldalon, telefonos és asztali nézettel. Sötétzöld borító, krémszínű lapok, arany kiemelés. Más néven lakáslista, kiajánló, árlista.">
+<meta name="description" content="Szamos | Major – négy tetőtéri otthon a Városmajor felett. Aktuális lakáslista, árak, alaprajzok és látványtervek.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+/* Elrendezés: egy hasáb, lakásonként egy lap; a .page szélessége dönt a telefonos / asztali formáról */
+:root{
+  --ink:#1c1c14; --stone:#6b6b58; --cream:#f5f0e6; --paper:#fbf8f1;
+  --gold:#9a7a2c; --gold2:#c9a84c; --dark:#0e160e; --line:#ddd4bf; --sold:#8a4a3a;
+  --display:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --mono:'DM Mono',ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{background:var(--dark)}
+body{margin:0;background:var(--dark);color:var(--ink);font-family:var(--display);font-size:19px;line-height:1.5}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-weight:500;text-wrap:balance;margin:0}
+.lab{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--stone)}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.page{container-type:inline-size;background:var(--cream);margin:0 auto;max-width:1240px}
+html.v-phone .page{max-width:420px}
+html.v-desk .page{min-width:1100px}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 16px;background:var(--dark);color:var(--cream);border-bottom:1px solid #26331f}
+.bar .brand{font-size:17px;letter-spacing:.04em;white-space:nowrap}
+.bar .brand b{font-weight:500;color:var(--gold2)}
+.view{display:flex;border:1px solid #3a4a30;border-radius:999px;overflow:hidden}
+.view button{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:none;border:0;color:#b9b6a2;padding:7px 11px;cursor:pointer}
+.view button[aria-pressed="true"]{background:var(--gold2);color:var(--dark)}
+</style>
+<div class="bar">
+  <div class="brand">Szamos <b>|</b> Major</div>
+  <div class="view" role="group" aria-label="Nézet">
+    <button type="button" data-v="auto" aria-pressed="true">Auto</button>
+    <button type="button" data-v="phone" aria-pressed="false">Telefon</button>
+    <button type="button" data-v="desk" aria-pressed="false">Asztali</button>
+  </div>
+</div>
+
+<div class="page">
+
+<style>
+.cover{position:relative;background:var(--dark);color:var(--cream)}
+.cover img{width:100%;aspect-ratio:4/5;object-fit:cover;opacity:.82}
+.cover .txt{position:absolute;inset:auto 0 0 0;padding:28px 20px 26px;background:linear-gradient(to top,rgba(14,22,14,.94) 35%,rgba(14,22,14,0))}
+.cover .lab{color:var(--gold2)}
+.cover h1{font-size:clamp(44px,13cqw,104px);line-height:.95;letter-spacing:.01em;margin:10px 0 8px}
+.cover h1 span{color:var(--gold2);font-weight:400}
+.cover p{margin:0;font-style:italic;font-size:clamp(20px,4.6cqw,30px)}
+.cover .valid{margin-top:16px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#cfc9b4}
+@container (min-width:760px){
+  .cover img{aspect-ratio:16/9}
+  .cover .txt{padding:60px 56px 44px}
+}
+</style>
+<header class="cover">
+  <img src="img/haz-este.jpg" alt="A Szamos Major épülete esti fényben" width="1600" height="955">
+  <div class="txt">
+    <div class="lab">Budapest · XII. kerület · Városmajor</div>
+    <h1>Szamos <span>|</span> Major</h1>
+    <p>Új otthonod a Park felett</p>
+    <div class="valid">Katalógus · érvényes: 2026. december 9.</div>
+  </div>
+</header>
+
+<style>
+.sec{padding:36px 20px}
+.sec h2{font-size:clamp(30px,7cqw,46px);line-height:1.05;margin:6px 0 14px}
+.sec p{margin:0 0 14px;max-width:62ch}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:22px}
+.facts div{background:var(--paper);padding:14px 14px 12px}
+.facts b{display:block;font-weight:500;font-size:24px;line-height:1.15}
+@container (min-width:760px){
+  .sec{padding:64px 56px}
+  .intro{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
+  .facts{margin-top:0}
+}
+</style>
+<section class="sec">
+  <div class="intro">
+    <div>
+      <div class="lab">A ház</div>
+      <h2>Négy otthon egy újjászületett épület tetején</h2>
+      <p>A Városmajor és a Szamos utca találkozásánál, a park lombkoronái felett épül a Szamos | Major. A meglévő ház tetőterében négy lakás kap helyet: egy galériás kislakás és három kétszintes otthon, mindegyik saját terasszal.</p>
+      <p>A lakások hőszivattyús fűtő-hűtő rendszerrel készülnek. A belső tereket a vevővel közösen alakítjuk ki.</p>
+    </div>
+    <div class="facts">
+      <div><span class="lab">Otthonok</span><b>4 lakás</b></div>
+      <div><span class="lab">Tervezett átadás</span><b>2027 Q1</b></div>
+      <div><span class="lab">Méretek</span><b>35–147 m²</b></div>
+      <div><span class="lab">Fűtés · hűtés</span><b>Hőszivattyú</b></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.list{background:var(--dark);color:var(--cream)}
+.list .lab{color:var(--gold2)}
+.rows{display:grid;gap:10px;margin-top:8px}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:16px;border:1px solid #2b3924;background:#131d12;text-decoration:none;color:inherit}
+.row .nm{font-size:26px;line-height:1.1}
+.row .nm small{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--gold2);margin-right:8px}
+.row .meta{grid-column:1/-1;font-family:var(--mono);font-size:12.5px;color:#cfc9b4;font-variant-numeric:tabular-nums}
+.row .pr{grid-column:1/-1;font-size:26px;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.pr s{color:#8f8a76;font-size:.8em}
+.pill{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:4px 9px;border:1px solid var(--gold2);color:var(--gold2);border-radius:999px;align-self:start;white-space:nowrap}
+.pill.sold{border-color:#c98a78;color:#e0a593}
+.row.is-sold .nm,.row.is-sold .meta{opacity:.6}
+.note{font-family:var(--mono);font-size:11.5px;color:#a9a48f;margin:16px 0 0;max-width:none}
+@container (min-width:760px){
+  .row{grid-template-columns:1.2fr 2fr 1fr auto;align-items:center;padding:18px 22px}
+  .row .meta,.row .pr{grid-column:auto}
+  .row .pr{justify-content:flex-end}
+  .row .pill{order:4;align-self:center}
+}
+</style>
+<section class="sec list" id="lakaslista">
+  <div class="lab">Lakáslista</div>
+  <h2>Aktuális árak</h2>
+  <div class="rows">
+    <a class="row" href="#boglar">
+      <div class="nm"><small>T1</small>Boglár</div><span class="pill">Elérhető</span>
+      <div class="meta">nettó 35,4 m² + állógaléria 7,3 m² · terasz 2,3 m²</div>
+      <div class="pr">109 M Ft</div>
+    </a>
+    <a class="row" href="#nap">
+      <div class="nm"><small>T2</small>Nap</div><span class="pill">Elérhető</span>
+      <div class="meta">nettó 131,46 m² · 4 szoba · terasz 28,57 m²</div>
+      <div class="pr"><s>350 M Ft</s>300 M Ft</div>
+    </a>
+    <a class="row is-sold" href="#harmat">
+      <div class="nm"><small>T3</small>Harmat</div><span class="pill sold">Eladva</span>
+      <div class="meta">nettó 98,39 m² · 4 szoba · terasz 15,99 m²</div>
+      <div class="pr"><s>280 M Ft</s></div>
+    </a>
+    <a class="row" href="#lomb">
+      <div class="nm"><small>T4</small>Lomb</div><span class="pill">Elérhető</span>
+      <div class="meta">nettó 146,8 m² · 4 szoba · terasz 12,2 m²</div>
+      <div class="pr">365 M Ft</div>
+    </a>
+  </div>
+  <p class="note">Az árak bruttó vételárak, millió forintban. Érvényes: 2026. december 9.</p>
+</section>
+
+<style>
+.apt{border-top:1px solid var(--line)}
+.apt .head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.apt h2{font-size:clamp(46px,12cqw,84px);margin:2px 0 10px}
+.apt .pill{border-color:var(--gold);color:var(--gold)}
+.apt .pill.sold{border-color:var(--sold);color:var(--sold)}
+.apt .lead{font-style:italic;font-size:22px;line-height:1.35}
+.fig{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:20px 0}
+.fig div{background:var(--paper);padding:12px 14px}
+.fig b{display:block;font-family:var(--mono);font-weight:400;font-size:19px;font-variant-numeric:tabular-nums;margin-top:2px}
+.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:4px 0 20px}
+.price b{font-weight:500;font-size:clamp(40px,10cqw,60px);line-height:1}
+.price s{font-size:26px;color:var(--stone)}
+.price .sold{color:var(--sold);letter-spacing:.06em}
+.cta{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:13px 20px;background:var(--dark);color:var(--cream);border:1px solid var(--dark)}
+.cta.ghost{background:none;color:var(--ink)}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.media{display:grid;gap:10px;margin-top:26px}
+.media figure{margin:0;background:var(--paper);border:1px solid var(--line)}
+.media button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.media figcaption{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--stone);padding:8px 12px}
+.media .plan img{padding:10px;background:#fff}
+details.rooms{margin-top:22px;border:1px solid var(--line);background:var(--paper)}
+details.rooms summary{cursor:pointer;padding:13px 14px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.rooms .lvl{padding:0 14px 14px}
+.rooms h3{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:6px 0 4px}
+.rooms ul{list-style:none;margin:0;padding:0}
+.rooms li{display:flex;justify-content:space-between;gap:16px;padding:5px 0;border-bottom:1px dotted var(--line)}
+.rooms li span:last-child{font-family:var(--mono);font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.apt.sold .fig,.apt.sold .media{opacity:.75}
+@container (min-width:760px){
+  .apt .cols{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start}
+  .fig{grid-template-columns:repeat(2,1fr)}
+  .media{margin-top:0;grid-template-columns:1fr 1fr}
+  .media .wide{grid-column:1/-1}
+  .rooms .lvls{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+}
+</style>
+
+<section class="sec apt" id="boglar">
+  <div class="cols">
+    <div>
+      <div class="head"><div class="lab">T1 · galériás lakás</div><span class="pill">Elérhető</span></div>
+      <h2>Boglár</h2>
+      <p class="lead">Hangulatos, nagy belmagasságú nappali állógalériával, különleges terasszal, egyedi atmoszférával és inspiráló részletekkel.</p>
+      <div class="fig">
+        <div><span class="lab">Nettó</span><b>35,4 m²</b></div>
+        <div><span class="lab">Állógaléria</span><b>7,3 m²</b></div>
+        <div><span class="lab">Összesen</span><b>42,7 m²</b></div>
+        <div><span class="lab">Terasz</span><b>2,3 m²</b></div>
+        <div><span class="lab">Szobák</span><b>1 + galéria</b></div>
+        <div><span class="lab">Átadás</span><b>2027 Q1</b></div>
+      </div>
+      <div class="price"><b>109 M Ft</b></div>
+      <div class="ctas"><a class="cta" href="https://szamosmajor.hu/#contact">Érdeklődöm</a><a class="cta ghost" href="https://szamosmajor.hu/boglar.html">Lakásoldal</a></div>
+      <details class="rooms">
+        <summary>Helyiséglista</summary>
+        <div class="lvl"><ul>
+          <li><span>Előtér</span><span>4,53 m²</span></li>
+          <li><span>Fürdő</span><span>3,85 m²</span></li>
+          <li><span>Konyha</span><span>5,14 m²</span></li>
+          <li><span>Nappali – étkező</span><span>21,78 m²</span></li>
+        </ul></div>
+      </details>
+    </div>
+    <div class="media">
+      <figure class="plan wide"><button type="button"><img loading="lazy" src="img/boglar-alaprajz.jpg" alt="Boglár alaprajz" width="1500" height="989"></button><figcaption>Alaprajz</figcaption></figure>
+      <figure><button type="button"><img loading="lazy" src="img/boglar-nappali.jpg" alt="Boglár nappali látványterv" width="1600" height="898"></button><figcaption>Nappali</figcaption></figure>
+      <figure><button type="button"><img loading="lazy" src="img/boglar-etkezo.jpg" alt="Boglár étkező és konyha látványterv" width="1600" height="900"></button><figcaption>Étkező – konyha</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec apt" id="nap">
+  <div class="cols">
+    <div>
+      <div class="head"><div class="lab">T2 · kétszintes lakás</div><span class="pill">Elérhető</span></div>
+      <h2>Nap</h2>
+      <p class="lead">Fényben úszó, tágas lakás hatalmas terasszal. Déli-délnyugati hangulat, szabad levegő, ikonikus lounge rész.</p>
+      <div class="fig">
+        <div><span class="lab">Nettó</span><b>131,46 m²</b></div>
+        <div><span class="lab">Bruttó</span><b>164,11 m²</b></div>
+        <div><span class="lab">Terasz</span><b>28,57 m²</b></div>
+        <div><span class="lab">Összesen</span><b>192,68 m²</b></div>
+        <div><span class="lab">Szobák</span><b>4</b></div>
+        <div><span class="lab">Átadás</span><b>2027 Q1</b></div>
+      </div>
+      <div class="price"><s>350 M Ft</s><b>300 M Ft</b></div>
+      <div class="ctas"><a class="cta" href="https://szamosmajor.hu/#contact">Érdeklődöm</a><a class="cta ghost" href="https://szamosmajor.hu/nap.html">Lakásoldal</a></div>
+      <details class="rooms">
+        <summary>Helyiséglista</summary>
+        <div class="lvl lvls">
+          <div><h3>Alsó szint</h3><ul>
+            <li><span>Előtér</span><span>10,04 m²</span></li>
+            <li><span>Gardrób</span><span>5,54 m²</span></li>
+            <li><span>Fürdő</span><span>6,22 m²</span></li>
+            <li><span>Kamra</span><span>1,38 m²</span></li>
+            <li><span>Konyha</span><span>9,50 m²</span></li>
+            <li><span>Nappali – étkező</span><span>50,47 m²</span></li>
+            <li><span>Gépészet</span><span>1,49 m²</span></li>
+            <li><span>Lépcső</span><span>4,36 m²</span></li>
+          </ul></div>
+          <div><h3>Felső szint</h3><ul>
+            <li><span>Közlekedő</span><span>3,95 m²</span></li>
+            <li><span>Gardrób-közlekedő</span><span>3,02 m²</span></li>
+            <li><span>Szoba</span><span>11,14 m²</span></li>
+            <li><span>Szoba</span><span>8,00 m²</span></li>
+            <li><span>Szoba</span><span>8,60 m²</span></li>
+            <li><span>Fürdő</span><span>6,46 m²</span></li>
+            <li><span>Zuhanyzó</span><span>2,04 m²</span></li>
+          </ul></div>
+        </div>
+      </details>
+    </div>
+    <div class="media">
+      <figure class="wide"><button type="button"><img loading="lazy" src="img/nap-terasz.jpg" alt="A Nap lakás terasza" width="1600" height="897"></button><figcaption>Terasz</figcaption></figure>
+      <figure class="plan"><button type="button"><img loading="lazy" src="img/nap-tetoter.jpg" alt="Nap alaprajz, alsó szint" width="1500" height="1434"></button><figcaption>Alaprajz · alsó szint</figcaption></figure>
+      <figure class="plan"><button type="button"><img loading="lazy" src="img/nap-galeria.jpg" alt="Nap alaprajz, felső szint" width="1500" height="1434"></button><figcaption>Alaprajz · felső szint</figcaption></figure>
+      <figure><button type="button"><img loading="lazy" src="img/nap-nappali.jpg" alt="Nap nappali látványterv" width="1600" height="897"></button><figcaption>Nappali</figcaption></figure>
+      <figure><button type="button"><img loading="lazy" src="img/nap-halo.jpg" alt="Nap hálószoba látványterv" width="1600" height="899"></button><figcaption>Hálószoba</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec apt sold" id="harmat">
+  <div class="cols">
+    <div>
+      <div class="head"><div class="lab">T3 · kétszintes lakás</div><span class="pill sold">Eladva</span></div>
+      <h2>Harmat</h2>
+      <p class="lead">Halk, elegáns duplex udvarra néző ablakokkal. Ez a lakás már gazdára talált.</p>
+      <div class="fig">
+        <div><span class="lab">Nettó</span><b>98,39 m²</b></div>
+        <div><span class="lab">Bruttó</span><b>126,99 m²</b></div>
+        <div><span class="lab">Terasz</span><b>15,99 m²</b></div>
+        <div><span class="lab">Összesen</span><b>142,98 m²</b></div>
+      </div>
+      <div class="price"><s>280 M Ft</s><b class="sold">ELADVA</b></div>
+    </div>
+    <div class="media">
+      <figure class="plan wide"><button type="button"><img loading="lazy" src="img/harmat-tetoter.jpg" alt="Harmat alaprajz, alsó szint" width="1500" height="1230"></button><figcaption>Alaprajz · alsó szint</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec apt" id="lomb">
+  <div class="cols">
+    <div>
+      <div class="head"><div class="lab">T4 · kétszintes lakás</div><span class="pill">Elérhető</span></div>
+      <h2>Lomb</h2>
+      <p class="lead">Természetbe simuló, zöldbe ágyazott otthon. Kétszintes tágasság, rengeteg helyiség, mindez a lombkorona védelme alatt.</p>
+      <div class="fig">
+        <div><span class="lab">Nettó</span><b>146,8 m²</b></div>
+        <div><span class="lab">Bruttó</span><b>176,52 m²</b></div>
+        <div><span class="lab">Terasz</span><b>12,2 m²</b></div>
+        <div><span class="lab">Összesen</span><b>188,72 m²</b></div>
+        <div><span class="lab">Szobák</span><b>4</b></div>
+        <div><span class="lab">Átadás</span><b>2027 Q1</b></div>
+      </div>
+      <div class="price"><b>365 M Ft</b></div>
+      <div class="ctas"><a class="cta" href="https://szamosmajor.hu/#contact">Érdeklődöm</a><a class="cta ghost" href="https://szamosmajor.hu/lomb.html">Lakásoldal</a></div>
+      <details class="rooms">
+        <summary>Helyiséglista</summary>
+        <div class="lvl lvls">
+          <div><h3>Alsó szint</h3><ul>
+            <li><span>Előszoba</span><span>10,24 m²</span></li>
+            <li><span>Szoba</span><span>10,65 m²</span></li>
+            <li><span>Zuhanyzó</span><span>2,65 m²</span></li>
+            <li><span>WC</span><span>2,24 m²</span></li>
+            <li><span>Konyha – étkező</span><span>14,23 m²</span></li>
+            <li><span>Nappali</span><span>24,38 m²</span></li>
+            <li><span>Szoba</span><span>14,29 m²</span></li>
+            <li><span>Zuhanyzó</span><span>3,89 m²</span></li>
+            <li><span>Gépészet</span><span>0,83 m²</span></li>
+            <li><span>Lépcsőtér</span><span>3,91 m²</span></li>
+          </ul></div>
+          <div><h3>Felső szint</h3><ul>
+            <li><span>Közlekedő</span><span>8,67 m²</span></li>
+            <li><span>Gardrób</span><span>17,15 m²</span></li>
+            <li><span>Szoba</span><span>11,60 m²</span></li>
+            <li><span>Zuhanyzó</span><span>2,60 m²</span></li>
+            <li><span>Szoba</span><span>13,75 m²</span></li>
+            <li><span>Fürdő</span><span>5,72 m²</span></li>
+          </ul></div>
+        </div>
+      </details>
+    </div>
+    <div class="media">
+      <figure class="plan wide"><button type="button"><img loading="lazy" src="img/lomb-tetoter.jpg" alt="Lomb alaprajz, alsó szint" width="1500" height="668"></button><figcaption>Alaprajz · alsó szint</figcaption></figure>
+      <figure class="plan wide"><button type="button"><img loading="lazy" src="img/lomb-galeria.jpg" alt="Lomb alaprajz, felső szint" width="1500" height="668"></button><figcaption>Alaprajz · felső szint</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.house{background:var(--dark);color:var(--cream)}
+.house .lab{color:var(--gold2)}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin:8px -20px 0;padding-left:20px;padding-right:20px;scrollbar-color:var(--gold) transparent}
+.strip figure{margin:0;flex:0 0 86%;min-width:0;scroll-snap-align:center}
+.strip button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.strip img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.strip figcaption{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#cfc9b4;padding-top:8px}
+@container (min-width:760px){
+  .strip{margin:8px -56px 0;padding-left:56px;padding-right:56px}
+  .strip figure{flex-basis:46%}
+}
+</style>
+<section class="sec house" id="haz">
+  <div class="lab">Látványtervek</div>
+  <h2>A ház nappal és este</h2>
+  <div class="strip" tabindex="0" aria-label="Látványtervek, vízszintesen görgethető">
+    <figure><button type="button"><img loading="lazy" src="img/haz-nappal.jpg" alt="Az épület nappal" width="1600" height="900"></button><figcaption>Az épület nappal</figcaption></figure>
+    <figure><button type="button"><img loading="lazy" src="img/kulso-1.jpg" alt="Külső látványterv" width="1600" height="897"></button><figcaption>Külső nézet</figcaption></figure>
+    <figure><button type="button"><img loading="lazy" src="img/terasz-nappal.jpg" alt="Terasz nappal" width="1600" height="900"></button><figcaption>Terasz nappal</figcaption></figure>
+    <figure><button type="button"><img loading="lazy" src="img/erkely-este.jpg" alt="Erkély este" width="1600" height="897"></button><figcaption>Erkély este</figcaption></figure>
+    <figure><button type="button"><img loading="lazy" src="img/terasz-este.jpg" alt="Terasz este" width="1600" height="900"></button><figcaption>Terasz este</figcaption></figure>
+  </div>
+</section>
+
+<style>
+.contact h2{margin-bottom:18px}
+.contact .big{font-size:clamp(30px,8cqw,48px);line-height:1.15;text-decoration:none;display:block}
+.contact dl{display:grid;gap:14px;margin:22px 0}
+.contact dt{margin-bottom:2px}
+.contact dd{margin:0;font-size:22px}
+.foot{padding:20px;border-top:1px solid var(--line);font-family:var(--mono);font-size:11.5px;line-height:1.6;color:var(--stone)}
+@container (min-width:760px){
+  .contact .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  .foot{padding:24px 56px}
+}
+</style>
+<section class="sec contact" id="kapcsolat">
+  <div class="cols">
+    <div>
+      <div class="lab">Kapcsolat</div>
+      <h2>Nézze meg személyesen</h2>
+      <p>Bejárást, műszaki egyeztetést vagy részletes ajánlatot az alábbi elérhetőségeken kérhet.</p>
+      <div class="ctas"><a class="cta" href="https://szamosmajor.hu/#contact">Érdeklődöm</a><a class="cta ghost" href="https://drive.google.com/file/d/1wQ4KptDKsShYcMzsHZZ1DE5jFPVpuV2Y/view">Műszaki leírás</a></div>
+    </div>
+    <dl>
+      <div><dt class="lab">Telefon</dt><dd><a class="big num" href="tel:+36706309603">+36 70 630 9603</a></dd></div>
+      <div><dt class="lab">E-mail</dt><dd><a href="mailto:hello@szamosmajor.hu">hello@szamosmajor.hu</a></dd></div>
+      <div><dt class="lab">Web</dt><dd><a href="https://szamosmajor.hu/">www.szamosmajor.hu</a></dd></div>
+      <div><dt class="lab">Értékesítés</dt><dd>bacstam | THE THREE</dd></div>
+    </dl>
+  </div>
+</section>
+<footer class="foot">
+  Szamos | Major · Budapest XII., Városmajor · Katalógus, 2026. december 9.<br>
+  A látványtervek illusztrációk. A bemutatott adatok tájékoztató jellegűek, a változtatás jogát fenntartjuk.
+</footer>
+
+</div>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,14,10,.95);display:none;align-items:center;justify-content:center;padding:12px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;background:#fff}
+.lb button{position:absolute;top:10px;right:12px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:var(--cream);color:var(--ink);border:0;padding:9px 13px;cursor:pointer}
+</style>
+<div class="lb" id="lb" role="dialog" aria-label="Nagyított kép"><img alt=""><button type="button">Bezár</button></div>
+
+<script>
+(function(){
+  var root=document.documentElement, vp=document.getElementById('vp');
+  var btns=document.querySelectorAll('.view button');
+  function setView(v){
+    root.classList.toggle('v-phone',v==='phone');
+    root.classList.toggle('v-desk',v==='desk');
+    vp.setAttribute('content',v==='desk'?'width=1180':'width=device-width, initial-scale=1');
+    btns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.v===v));});
+    try{localStorage.setItem('szm-kat-view',v);}catch(e){}
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){setView(b.dataset.v);});});
+  var saved='auto';
+  try{saved=localStorage.getItem('szm-kat-view')||'auto';}catch(e){}
+  if(saved!=='auto')setView(saved);
+
+  var lb=document.getElementById('lb'), lbImg=lb.querySelector('img');
+  document.querySelectorAll('.media button,.strip button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var im=b.querySelector('img'); lbImg.src=im.src; lbImg.alt=im.alt; lb.classList.add('on');
+    });
+  });
+  function close(){lb.classList.remove('on');}
+  lb.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+</body>
+</html>

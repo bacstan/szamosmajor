@@ -1,0 +1,29 @@
+name: Képek letöltése
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/kepek.txt
+      - scripts/kepek.sh
+      - .github/workflows/kepek.yml
+
+permissions:
+  contents: write
+
+jobs:
+  kepek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: ImageMagick
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
+      - name: Képek letöltése
+        run: bash scripts/kepek.sh
+      - name: Mentés a tárolóba
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img
+          git diff --cached --quiet || (git commit -m "Képek letöltése a saját tárhelyre" && git push)

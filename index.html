@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Szamos | Major — Újépítésű lakások a Városmajornál, Budapest XII.</title>
+<!-- SEO -->
+<meta name="description" content="Százéves neobarokk villa négy újépítésű lakással a Városmajor parknál. Hőszivattyús fűtés-hűtés, kerten belüli beállók, átadás: 2027 Q1. Értékesítés: bacstam | THE THREE.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://szamosmajor.hu/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230e160e'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23c9a84c' text-anchor='middle'%3ES%7CM%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Szamos | Major">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:title" content="Szamos | Major — Újépítésű lakások a Városmajornál, Budapest XII.">
+<meta property="og:description" content="Százéves neobarokk villa négy újépítésű lakással a Városmajor parknál. Hőszivattyús fűtés-hűtés, kerten belüli beállók, átadás: 2027 Q1. Értékesítés: bacstam | THE THREE.">
+<meta property="og:url" content="https://szamosmajor.hu/">
+<meta property="og:image" content="https://szamosmajor.hu/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Szamos | Major — Újépítésű lakások a Városmajornál, Budapest XII.">
+<meta name="twitter:description" content="Százéves neobarokk villa négy újépítésű lakással a Városmajor parknál. Hőszivattyús fűtés-hűtés, kerten belüli beállók, átadás: 2027 Q1. Értékesítés: bacstam | THE THREE.">
+<meta name="twitter:image" content="img/1Tmplc1v_xt5eP8WeCksOn-6Mi9JNU5k8.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ApartmentComplex","name":"Szamos | Major","url":"https://szamosmajor.hu/","address":{"@type":"PostalAddress","streetAddress":"Városmajor utca – Szamos utca sarok","addressLocality":"Budapest","postalCode":"1122","addressCountry":"HU"},"numberOfAvailableAccommodationUnits":{"@type":"QuantitativeValue","value":3}}</script>
+<!-- /SEO -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1c1c14; --ink2:#3a3a2e; --stone:#6b6b58;
+  --cream:#f5f0e6; --gold:#9a7a2c; --gold2:#c9a84c;
+  --dark:#0e160e; --dark2:#1a2e1a;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:#f5f0e6;color:#1c1c14;font-family:'DM Mono',monospace;overflow-x:hidden;}
+
+@media(pointer:fine){body{cursor:none;}a,button,.apt-dot,.gal-tgl{cursor:none;}}
+#cur{position:fixed;width:7px;height:7px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);display:none;}
+#cur-ring{position:fixed;width:36px;height:36px;border:1px solid rgba(154,122,44,.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:transform .25s;display:none;}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:24px 48px;}
+nav::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(8,13,8,.7),transparent);pointer-events:none;transition:background .4s;}
+nav.scrolled::before{background:linear-gradient(to bottom,rgba(245,240,230,.96) 60%,transparent);backdrop-filter:blur(3px);}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:1.1rem;letter-spacing:.28em;color:#f5f0e6;text-decoration:none;position:relative;transition:color .3s;}
+nav.scrolled .nav-logo{color:var(--ink);}
+.nav-logo .sep{color:var(--gold2);}
+.nav-links{display:flex;gap:36px;list-style:none;position:relative;}
+.nav-links a{font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(245,240,230,.8);text-decoration:none;transition:color .3s;}
+nav.scrolled .nav-links a{color:var(--stone);}
+.nav-links a:hover{color:var(--gold2)!important;}
+
+/* HERO */
+#hero{position:relative;height:100vh;overflow:hidden;display:flex;align-items:flex-end;background:var(--dark);}
+.hero-media{position:absolute;inset:0;}
+.hero-media img{width:100%;height:100%;object-fit:cover;display:block;}
+.hero-media::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(8,13,8,.85) 0%,rgba(8,13,8,.15) 50%,rgba(8,13,8,.4) 100%);}
+.hero-body{position:relative;z-index:3;width:100%;padding:0 60px 70px;}
+.hero-eyebrow{font-size:.58rem;letter-spacing:.45em;text-transform:uppercase;color:var(--gold2);margin-bottom:20px;opacity:0;transform:translateY(16px);animation:fadeUp .9s ease .5s forwards;}
+.hero-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(4rem,11vw,12rem);font-weight:300;line-height:.88;color:#f5f0e6;opacity:0;transform:translateY(40px);animation:fadeUp 1.2s ease .8s forwards;text-shadow:0 4px 50px rgba(0,0,0,.5);}
+.hero-h1 .sep{color:var(--gold2);font-style:italic;display:inline-block;transform:scaleX(.55);}
+.hero-h1 .line2{display:block;font-style:italic;font-size:clamp(2.8rem,7.5vw,8rem);color:rgba(245,240,230,.25);-webkit-text-stroke:1.5px rgba(245,240,230,.75);letter-spacing:.1em;margin-top:-.04em;text-shadow:none;}
+.hero-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(1rem,1.8vw,1.4rem);font-style:italic;color:rgba(245,240,230,.85);margin-top:24px;opacity:0;animation:fadeUp 1s ease 1.3s forwards;letter-spacing:.04em;text-shadow:0 2px 20px rgba(0,0,0,.6);}
+.hero-scroll{position:absolute;bottom:70px;right:56px;display:flex;flex-direction:column;align-items:center;gap:10px;opacity:0;animation:fadeUp 1s ease 1.8s forwards;z-index:3;}
+.hero-scroll-lbl{font-size:.5rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold2);writing-mode:vertical-rl;}
+.scroll-line{width:1px;height:50px;background:linear-gradient(to bottom,var(--gold2),transparent);animation:drop 2.2s ease-in-out infinite;}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top;opacity:1;}55%{transform:scaleY(1);transform-origin:top;opacity:1;}100%{transform:scaleY(1);transform-origin:bottom;opacity:0;}}
+@keyframes fadeUp{to{opacity:1;transform:translateY(0);}}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .85s ease,transform .85s ease;}
+.reveal.on{opacity:1;transform:none;}
+.d1{transition-delay:.12s;}.d2{transition-delay:.24s;}.d3{transition-delay:.36s;}.d4{transition-delay:.48s;}
+.gold-rule{width:100%;height:1px;background:linear-gradient(to right,transparent,rgba(154,122,44,.4),transparent);}
+
+/* MANIFESTO */
+#manifesto{background:#f5f0e6;position:relative;padding:120px 0;overflow:hidden;}
+.m-bg-num{position:absolute;top:50%;left:-3vw;transform:translateY(-50%);font-family:'Cormorant Garamond',serif;font-size:32vw;font-weight:300;color:transparent;-webkit-text-stroke:1px rgba(154,122,44,.1);pointer-events:none;user-select:none;line-height:1;}
+.m-inner{position:relative;z-index:1;max-width:1320px;margin:0 auto;padding:0 60px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.m-text h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,4.5vw,5rem);font-weight:300;line-height:1.1;color:var(--ink);}
+.m-text h2 em{font-style:italic;color:var(--gold);}
+.m-text p{margin-top:24px;font-size:.72rem;line-height:2.1;color:var(--stone);max-width:400px;}
+.m-stats{display:grid;grid-template-columns:1fr 1fr;gap:32px;}
+.stat{border-top:1px solid rgba(154,122,44,.3);padding-top:20px;}
+.stat-n{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:300;color:var(--ink);line-height:1;}
+.stat-n span{color:var(--gold);font-size:1.2rem;}
+.stat-l{font-size:.55rem;letter-spacing:.22em;text-transform:uppercase;color:var(--stone);margin-top:6px;}
+
+/* ÉPÜLET */
+#epulet{position:relative;min-height:100vh;display:grid;grid-template-columns:55% 45%;background:#f5f0e6;}
+.ep-visual{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--dark);}
+.ep-visual img{width:100%;height:100%;object-fit:cover;display:block;}
+.ep-visual::after{content:'';position:absolute;right:0;top:0;bottom:0;width:80px;background:linear-gradient(to right,transparent,#f5f0e6);}
+.ep-text{background:#f5f0e6;padding:100px 60px 100px 44px;display:flex;flex-direction:column;justify-content:center;}
+.sec-label{font-size:.55rem;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:32px;display:flex;align-items:center;gap:14px;}
+.sec-label::before{content:'';display:block;width:36px;height:1px;background:var(--gold);}
+.ep-text h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3vw,3.6rem);font-weight:300;line-height:1.18;color:var(--ink);margin-bottom:32px;}
+.ep-text p{font-size:.7rem;line-height:2.1;color:var(--stone);margin-bottom:18px;max-width:400px;}
+.timeline{margin-top:48px;border-top:1px solid rgba(28,28,20,.12);padding-top:32px;}
+.tl-item{display:flex;gap:20px;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(28,28,20,.08);}
+.tl-year{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--gold);min-width:72px;flex-shrink:0;}
+.tl-desc{font-size:.63rem;line-height:1.9;color:var(--stone);}
+
+/* GALÉRIA — NAPPAL/ESTE */
+#galeria{background:var(--dark);padding:110px 0 90px;position:relative;overflow:hidden;transition:background 1.2s ease;}
+.gal-hdr{text-align:center;padding:0 40px;margin-bottom:56px;position:relative;z-index:2;}
+.gal-hdr h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4.2vw,4.6rem);font-weight:300;color:#f0ebe0;transition:color 1s;}
+.gal-hdr h2 em{font-style:italic;color:var(--gold2);}
+.gal-hdr p{font-size:.6rem;letter-spacing:.22em;color:#7a9898;text-transform:uppercase;margin-top:12px;transition:color 1s;}
+.gal-tgl.day .gal-stage-wrap{padding:0 60px;position:relative;z-index:2;}
+.gal-stage{position:relative;width:100%;aspect-ratio:16/9;max-height:82vh;overflow:hidden;background:#0a120a;}
+.gal-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;background:#0a120a;will-change:transform,clip-path,opacity;}
+.gal-stage img.act{opacity:1;z-index:2;}
+.gal-stage img.in-next{animation:wipeNext .85s cubic-bezier(.7,0,.2,1) both;}
+.gal-stage img.in-prev{animation:wipePrev .85s cubic-bezier(.7,0,.2,1) both;}
+.gal-stage img.out{opacity:1;z-index:1;animation:stageOut .85s ease both;}
+.gal-stage img.kb{animation:kenburns 18s ease-in-out infinite alternate;}
+@keyframes wipeNext{from{clip-path:inset(0 0 0 100%);transform:scale(1.07);}to{clip-path:inset(0 0 0 0);transform:scale(1);}}
+@keyframes wipePrev{from{clip-path:inset(0 100% 0 0);transform:scale(1.07);}to{clip-path:inset(0 0 0 0);transform:scale(1);}}
+@keyframes stageOut{from{transform:scale(1);opacity:1;}to{transform:scale(.96);opacity:0;}}
+@keyframes kenburns{from{transform:scale(1);}to{transform:scale(1.045);}}
+.gal-sweep{position:absolute;top:0;bottom:0;left:0;width:3px;background:linear-gradient(to bottom,transparent,var(--gold2) 30%,var(--gold2) 70%,transparent);box-shadow:0 0 24px 4px rgba(201,168,76,.5);z-index:6;opacity:0;pointer-events:none;}
+.gal-stage.sweep-r .gal-sweep{animation:sweepR .85s cubic-bezier(.7,0,.2,1);}
+.gal-stage.sweep-l .gal-sweep{animation:sweepL .85s cubic-bezier(.7,0,.2,1);}
+@keyframes sweepR{0%{left:0;opacity:1;}100%{left:calc(100% - 3px);opacity:0;}}
+@keyframes sweepL{0%{left:calc(100% - 3px);opacity:1;}100%{left:0;opacity:0;}}
+.gal-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:52px;height:52px;border:1.5px solid rgba(201,168,76,.6);border-radius:50%;background:rgba(8,13,8,.4);backdrop-filter:blur(4px);color:var(--gold2);font-size:1.1rem;display:flex;align-items:center;justify-content:center;transition:background .3s,transform .3s;}
+.gal-arrow:hover{background:rgba(8,13,8,.65);transform:translateY(-50%) scale(1.08);}
+.gal-prev{left:24px;}
+.gal-next{right:24px;}
+.gal-counter{position:absolute;bottom:20px;left:28px;z-index:5;font-size:.62rem;letter-spacing:.28em;color:#f0ebe0;background:rgba(8,13,8,.5);backdrop-filter:blur(4px);padding:10px 18px;text-transform:uppercase;}
+.gal-counter b{color:var(--gold2);font-weight:400;}
+/* Filter chips */
+.gal-filters{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:30px;}
+.gal-chip{font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.25em;text-transform:uppercase;color:#7a9898;background:transparent;border:1px solid rgba(122,152,152,.35);padding:11px 26px;transition:all .3s;}
+.gal-chip.on{color:var(--gold2);border-color:var(--gold2);}
+.gal-chip:hover{color:var(--gold2);}
+/* Thumbnail filmstrip */
+.gal-strip-wrap{padding:4px 60px 0;position:relative;z-index:2;}
+.gal-strip{display:flex;gap:4px;overflow-x:auto;padding:16px 0 8px;scrollbar-width:thin;scrollbar-color:rgba(201,168,76,.4) transparent;}
+.gal-strip::-webkit-scrollbar{height:4px;}
+.gal-strip::-webkit-scrollbar-thumb{background:rgba(201,168,76,.4);border-radius:2px;}
+.gal-strip::-webkit-scrollbar-track{background:rgba(255,255,255,.05);}
+.gal-th{position:relative;flex:0 0 auto;width:130px;aspect-ratio:16/10;overflow:hidden;cursor:pointer;opacity:.55;transition:opacity .3s,outline .3s;outline:1.5px solid transparent;outline-offset:-1.5px;background:#111a11;}
+.gal-th:hover{opacity:.85;}
+.gal-th.on{opacity:1;outline-color:var(--gold2);}
+.gal-th img{width:100%;height:100%;object-fit:cover;display:block;}
+.gal-th .th-n{position:absolute;bottom:0;right:0;font-size:.48rem;letter-spacing:.12em;color:#f0ebe0;background:rgba(8,13,8,.75);padding:3px 7px;}
+.gal-th.hidden{display:none;}
+
+/* APARTMENTS */
+#apartments{background:#f5f0e6;}
+.apt-hdr{text-align:center;padding:100px 40px 64px;position:relative;overflow:hidden;background:#f5f0e6;}
+.apt-hdr-ghost{position:absolute;inset:0;font-family:'Cormorant Garamond',serif;font-size:24vw;font-weight:300;color:transparent;-webkit-text-stroke:1px rgba(154,122,44,.08);display:flex;align-items:center;justify-content:center;pointer-events:none;user-select:none;}
+.apt-hdr h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,4.5rem);font-weight:300;color:var(--ink);position:relative;z-index:1;}
+.apt-hdr p{font-size:.62rem;letter-spacing:.2em;color:var(--stone);margin-top:12px;position:relative;z-index:1;}
+.apt-scroll{display:grid;grid-template-columns:repeat(4,100vw);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-ms-overflow-style:none;cursor:grab;}
+.apt-scroll::-webkit-scrollbar{display:none;}
+.apt-scroll:active{cursor:grabbing;}
+.apt-panel{scroll-snap-align:start;height:82vh;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;position:relative;}
+.apt-panel[data-apt="lomb"]{--ac:#6db86d;}
+.apt-panel[data-apt="nap"]{--ac:#d4813a;}
+.apt-panel[data-apt="harmat"]{--ac:#7ab8d4;}
+.apt-panel[data-apt="boglar"]{--ac:#d4849e;}
+.apt-vis{position:relative;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center;padding:30px;}
+.apt-vis img{max-width:100%;max-height:100%;object-fit:contain;transition:transform .8s ease;}
+.apt-panel:hover .apt-vis img{transform:scale(1.03);}
+.apt-vis-tag{position:absolute;top:20px;left:20px;font-size:.5rem;letter-spacing:.25em;text-transform:uppercase;color:var(--stone);background:rgba(245,240,230,.9);padding:8px 14px;z-index:2;}
+.apt-info{background:#111a11;padding:50px 44px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;}
+.apt-info::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--ac);opacity:.7;}
+.apt-ghost{position:absolute;bottom:-12px;right:-6px;font-family:'Cormorant Garamond',serif;font-size:8rem;font-weight:300;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.04);user-select:none;pointer-events:none;white-space:nowrap;}
+.apt-type{font-size:.52rem;letter-spacing:.38em;text-transform:uppercase;color:var(--ac);margin-bottom:18px;position:relative;z-index:1;}
+.apt-name{font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,5vw,5rem);font-weight:300;line-height:.92;color:#f0ebe0;margin-bottom:32px;position:relative;z-index:1;}
+.apt-specs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:40px;position:relative;z-index:1;}
+.apt-sp{border-top:1px solid rgba(240,235,224,.12);padding-top:12px;}
+.apt-sp-val{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;color:#f0ebe0;line-height:1;}
+.apt-sp-val sup{font-family:'DM Mono',monospace;font-size:.6rem;color:var(--ac);vertical-align:super;}
+.apt-sp-lbl{font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;color:#7a9898;margin-top:4px;}
+.apt-cta{display:inline-flex;align-items:center;gap:12px;font-size:.56rem;letter-spacing:.25em;text-transform:uppercase;color:var(--ac);text-decoration:none;border-bottom:1px solid rgba(154,122,44,.4);padding-bottom:5px;width:fit-content;transition:gap .3s;position:relative;z-index:1;}
+.apt-cta:hover{gap:24px;}
+.apt-cta::after{content:'→';}
+.sold-ribbon{position:absolute;top:36px;right:-52px;transform:rotate(45deg);background:#8a2a2a;color:#f5f0e6;font-size:.62rem;letter-spacing:.35em;text-transform:uppercase;padding:10px 60px;z-index:5;box-shadow:0 2px 14px rgba(0,0,0,.3);}
+.apt-panel.sold .apt-vis img{filter:grayscale(.7) opacity(.75);}
+.apt-panel.sold .apt-cta{color:#7a9898;border-color:rgba(122,152,152,.3);pointer-events:none;}
+.apt-panel.sold .apt-cta::after{content:'';}
+.apt-dots{display:flex;align-items:center;justify-content:center;gap:10px;padding:24px;background:#f5f0e6;}
+.apt-dot{width:5px;height:5px;border-radius:50%;background:rgba(107,107,88,.35);cursor:pointer;transition:all .3s;}
+.apt-dot.on{width:24px;border-radius:3px;background:var(--gold);}
+
+/* VIDEOS */
+#videos{background:var(--dark);padding:100px 0;}
+.vid-hdr{padding:0 60px;margin-bottom:64px;display:flex;align-items:baseline;justify-content:space-between;}
+.vid-hdr h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.9rem,3.5vw,4rem);font-weight:300;color:#f0ebe0;}
+.vid-hdr h2 em{font-style:italic;color:var(--gold2);}
+.vid-sub{font-size:.56rem;letter-spacing:.2em;color:#7a9898;text-transform:uppercase;max-width:180px;text-align:right;line-height:1.8;}
+.vid-grid{display:grid;grid-template-columns:3.1fr 1fr;gap:4px;padding:0 60px;}
+.vid-col{display:flex;flex-direction:column;gap:4px;}
+.vid-panel{position:relative;overflow:hidden;background:#0a120a;}
+.vid-panel.wide{aspect-ratio:16/9;}
+.vid-panel.tall{aspect-ratio:9/16;}
+.vid-panel iframe{position:absolute;inset:0;width:100%;height:100%;border:none;}
+.play-btn{width:62px;height:62px;border:1.5px solid rgba(201,168,76,.7);border-radius:50%;background:rgba(8,13,8,.45);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;transition:transform .3s,border-color .3s;}
+.vid-panel:hover .play-btn{transform:scale(1.14);border-color:var(--gold2);}
+.play-arrow{width:0;height:0;border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent var(--gold2);margin-left:4px;}
+.vid-tag{position:absolute;top:0;left:0;z-index:3;font-size:.5rem;letter-spacing:.28em;text-transform:uppercase;color:#f0ebe0;background:rgba(8,13,8,.65);backdrop-filter:blur(4px);padding:9px 16px;pointer-events:none;}
+.vid-tag b{color:var(--gold2);font-weight:400;}
+.vid-ext{position:absolute;bottom:10px;right:12px;z-index:4;font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;color:#f0ebe0;background:rgba(8,13,8,.6);padding:7px 12px;text-decoration:none;transition:color .3s;}
+.vid-ext:hover{color:var(--gold2);}
+
+/* LOCATION */
+#loc{background:#f5f0e6;border-top:1px solid rgba(28,28,20,.1);border-bottom:1px solid rgba(28,28,20,.1);padding:60px 0;}
+.loc-strip{display:flex;}
+.loc-b{flex:1;padding:36px 44px;border-right:1px solid rgba(28,28,20,.1);display:flex;flex-direction:column;gap:8px;}
+.loc-b:last-child{border-right:none;}
+.loc-v{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,3.2vw,3.4rem);font-weight:300;color:var(--ink);line-height:1;}
+.loc-v .u{font-family:'DM Mono',monospace;font-size:.75rem;color:var(--gold);margin-left:3px;}
+.loc-l{font-size:.53rem;letter-spacing:.22em;text-transform:uppercase;color:var(--stone);}
+.loc-d{font-size:.62rem;color:var(--stone);line-height:1.7;}
+
+/* PARK */
+#park{position:relative;min-height:75vh;display:flex;align-items:center;overflow:hidden;background:var(--dark2);}
+.park-bg-grad{position:absolute;inset:0;background:radial-gradient(ellipse at 15% 55%,rgba(30,70,30,.4) 0%,transparent 55%),#0e180e;}
+.park-content{position:relative;z-index:2;max-width:1320px;margin:0 auto;padding:100px 60px;display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:center;}
+.park-l h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,4.4rem);font-weight:300;line-height:1.1;color:#f0ebe0;margin-bottom:24px;}
+.park-l h2 em{font-style:italic;color:var(--gold2);}
+.park-l p{font-size:.68rem;line-height:2.1;color:#b8c4b8;max-width:360px;}
+.park-r{display:flex;flex-direction:column;}
+.park-item{display:flex;gap:18px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(240,235,224,.08);}
+.park-ico{width:28px;height:28px;flex-shrink:0;border:1px solid rgba(201,168,76,.35);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:2px;}
+.park-ico svg{width:12px;height:12px;fill:var(--gold2);}
+.park-txt{font-size:.65rem;line-height:1.85;color:#b8c4b8;}
+.park-txt strong{display:block;color:#f0ebe0;font-weight:400;font-size:.63rem;margin-bottom:2px;}
+
+/* CONTACT */
+#contact{background:#f5f0e6;position:relative;overflow:hidden;padding:120px 60px 90px;}
+.contact-ghost{position:absolute;bottom:-40px;left:-10px;font-family:'Cormorant Garamond',serif;font-size:24vw;font-weight:300;color:transparent;-webkit-text-stroke:1px rgba(154,122,44,.08);pointer-events:none;user-select:none;white-space:nowrap;}
+.contact-inner{position:relative;z-index:1;max-width:1320px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;}
+.contact-l h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4.2vw,4.8rem);font-weight:300;line-height:1.06;color:var(--ink);margin-bottom:24px;}
+.contact-l h2 em{color:var(--gold);font-style:italic;}
+.contact-l p{font-size:.68rem;line-height:2.05;color:var(--stone);max-width:360px;margin-bottom:40px;}
+.c-info{display:flex;flex-direction:column;gap:20px;}
+.ci-l{font-size:.5rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:2px;}
+.ci-v{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);}
+.c-form{display:flex;flex-direction:column;gap:16px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.f-field{display:flex;flex-direction:column;gap:5px;}
+.f-field label{font-size:.5rem;letter-spacing:.25em;text-transform:uppercase;color:var(--stone);}
+.f-field input,.f-field textarea,.f-field select{background:transparent;border:none;border-bottom:1.5px solid rgba(28,28,20,.2);color:var(--ink);font-family:'DM Mono',monospace;font-size:.68rem;padding:10px 0;outline:none;transition:border-color .3s;width:100%;}
+.f-field input::placeholder,.f-field textarea::placeholder{color:rgba(107,107,88,.45);}
+.f-field input:focus,.f-field textarea:focus,.f-field select:focus{border-color:var(--gold);}
+.f-field textarea{resize:none;height:72px;}
+.sel-wrap{position:relative;}
+.sel-wrap::after{content:'▾';position:absolute;right:2px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:.7rem;pointer-events:none;}
+.f-field select{appearance:none;-webkit-appearance:none;cursor:pointer;}
+.f-field select option{background:#f5f0e6;color:var(--ink);}
+.submit-btn{align-self:flex-start;margin-top:6px;background:transparent;border:1.5px solid var(--gold);color:var(--gold);font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;padding:15px 40px;cursor:pointer;position:relative;overflow:hidden;transition:color .35s;}
+.submit-btn::before{content:'';position:absolute;inset:0;background:var(--gold);transform:translateX(-100%);transition:transform .35s ease;z-index:0;}
+.submit-btn:hover::before{transform:translateX(0);}
+.submit-btn:hover{color:#f5f0e6;}
+.submit-btn span{position:relative;z-index:1;}
+
+
+/* ═══ LAKÁS MODAL ═══ */
+.apt-modal{position:fixed;inset:0;z-index:500;background:rgba(8,13,8,.97);display:none;flex-direction:column;}
+.apt-modal.open{display:flex;}
+.am-head{display:flex;align-items:center;justify-content:space-between;padding:22px 40px;border-bottom:1px solid rgba(240,235,224,.08);flex-shrink:0;}
+.am-title{display:flex;align-items:baseline;gap:18px;}
+.am-name{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:300;color:#f0ebe0;line-height:1;}
+.am-sub{font-size:.55rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2);}
+.am-sold{font-size:.52rem;letter-spacing:.3em;text-transform:uppercase;color:#f5f0e6;background:#8a2a2a;padding:6px 14px;}
+.am-close{width:44px;height:44px;border:1.5px solid rgba(201,168,76,.5);border-radius:50%;background:transparent;color:var(--gold2);font-size:1rem;display:flex;align-items:center;justify-content:center;transition:transform .3s,border-color .3s;cursor:pointer;}
+.am-close:hover{transform:rotate(90deg);border-color:var(--gold2);}
+.am-stage{position:relative;flex:1;min-height:0;margin:16px 40px 0;background:#fff;overflow:hidden;}
+.am-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s;}
+.am-stage img.act{opacity:1;}
+.am-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:46px;height:46px;border:1.5px solid rgba(154,122,44,.6);border-radius:50%;background:rgba(245,240,230,.85);color:var(--gold);font-size:1rem;display:flex;align-items:center;justify-content:center;transition:transform .3s;cursor:pointer;}
+.am-arrow:hover{transform:translateY(-50%) scale(1.1);}
+.am-prev{left:16px;}
+.am-next{right:16px;}
+.am-cap{position:absolute;bottom:14px;left:18px;z-index:5;font-size:.58rem;letter-spacing:.25em;text-transform:uppercase;color:#f0ebe0;background:rgba(8,13,8,.65);padding:8px 14px;}
+.am-strip{display:flex;gap:4px;padding:14px 40px 22px;overflow-x:auto;flex-shrink:0;scrollbar-width:thin;}
+.am-th{flex:0 0 auto;width:110px;aspect-ratio:16/10;overflow:hidden;cursor:pointer;opacity:.5;outline:1.5px solid transparent;outline-offset:-1.5px;transition:opacity .3s,outline-color .3s;background:#fff;}
+.am-th.on{opacity:1;outline-color:var(--gold2);}
+.am-th:hover{opacity:.85;}
+.am-th img{width:100%;height:100%;object-fit:cover;display:block;}
+.am-cta-row{display:flex;align-items:center;gap:24px;padding:0 40px 22px;flex-shrink:0;}
+.am-cta{font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold2);text-decoration:none;border:1.5px solid var(--gold2);padding:13px 34px;transition:background .3s,color .3s;cursor:pointer;background:transparent;}
+.am-cta:hover{background:var(--gold2);color:#0e160e;}
+.apt-vis{cursor:pointer;}
+.apt-open{display:inline-flex;align-items:center;gap:12px;font-size:.56rem;letter-spacing:.25em;text-transform:uppercase;color:#f0ebe0;text-decoration:none;border:1px solid rgba(240,235,224,.3);padding:12px 24px;width:fit-content;margin-bottom:18px;transition:border-color .3s,color .3s;position:relative;z-index:1;cursor:pointer;background:transparent;font-family:'DM Mono',monospace;}
+.apt-open:hover{border-color:var(--gold2);color:var(--gold2);}
+@media(max-width:900px){
+  .am-head{padding:16px 16px;}
+  .am-name{font-size:1.6rem;}
+  .am-stage{margin:10px 12px 0;}
+  .am-strip{padding:10px 12px 14px;}
+  .am-cta-row{padding:0 12px 16px;}
+}
+
+footer{background:var(--dark);border-top:1px solid rgba(154,122,44,.15);padding:40px 60px;display:flex;align-items:center;justify-content:space-between;}
+.f-brand{font-family:'Cormorant Garamond',serif;font-size:1rem;letter-spacing:.22em;color:#d4cbb8;}
+.f-brand .sep{color:var(--gold2);}
+.f-copy{font-size:.5rem;letter-spacing:.14em;color:rgba(122,152,152,.55);}
+.f-links{display:flex;gap:24px;list-style:none;}
+.f-links a{font-size:.5rem;letter-spacing:.18em;text-transform:uppercase;color:#7a9898;text-decoration:none;transition:color .3s;}
+.f-links a:hover{color:var(--gold2);}
+
+@media(max-width:900px){
+  nav{padding:16px 20px;}
+  .nav-links{display:none;}
+  .m-inner{grid-template-columns:1fr;gap:40px;padding:0 24px;}
+  #epulet{grid-template-columns:1fr;}
+  .ep-visual{position:relative;height:60vw;}
+  .ep-text{padding:56px 24px;}
+  .apt-scroll{grid-template-columns:repeat(4,94vw);}
+  .apt-panel{grid-template-columns:1fr;height:auto;}
+  .apt-vis{height:64vw;padding:16px;}
+  .gal-stage-wrap{padding:0 12px;}
+  .gal-stage{aspect-ratio:16/10;}
+  .gal-arrow{width:40px;height:40px;}
+  .gal-prev{left:10px;}
+  .gal-next{right:10px;}
+  .gal-counter{bottom:12px;left:14px;padding:7px 12px;}
+  .gal-strip-wrap{padding:4px 12px 0;}
+  .gal-th{width:96px;}
+  .vid-grid{grid-template-columns:1fr;padding:0 12px;}
+  .vid-col:last-child{flex-direction:row;}
+  .vid-col:last-child .vid-panel{flex:1;}
+  .vid-hdr{padding:0 20px;flex-direction:column;gap:10px;}
+  .park-content{grid-template-columns:1fr;gap:44px;padding:70px 24px;}
+  .contact-inner{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  #contact{padding:70px 24px;}
+  .loc-strip{flex-direction:column;}
+  .loc-b{border-right:none;border-bottom:1px solid rgba(28,28,20,.1);}
+  footer{flex-direction:column;gap:18px;text-align:center;padding:32px 24px;}
+  .hero-body{padding:0 24px 60px;}
+  .hero-scroll{right:24px;}
+  .sold-ribbon{top:28px;right:-58px;font-size:.55rem;}
+}
+</style>
+</head>
+<body>
+
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<nav id="mainNav">
+  <a href="#" class="nav-logo">Szamos <span class="sep">|</span> Major</a>
+  <ul class="nav-links">
+    <li><a href="#galeria">Galéria</a></li>
+    <li><a href="#apartments">Lakások</a></li>
+    <li><a href="#videos">Videók</a></li>
+    <li><a href="#contact">Kapcsolat</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <div class="hero-media">
+    <img src="img/1Tmplc1v_xt5eP8WeCksOn-6Mi9JNU5k8.jpg" alt="Szamos Major esti látkép">
+  </div>
+  <div class="hero-body">
+    <p class="hero-eyebrow">Budapest · XII. kerület · Városmajor</p>
+    <h1 class="hero-h1">Szamos<span class="sep"> | </span><span class="line2">Major</span></h1>
+    <p class="hero-sub">Ahol a Park vége van, ott kezdődik az otthonod.</p>
+  </div>
+  <div class="hero-scroll">
+    <span class="hero-scroll-lbl">Görgess le</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<section id="manifesto">
+  <div class="m-bg-num">4</div>
+  <div class="m-inner">
+    <div class="m-text reveal">
+      <h2>Egy épület,<br>amely <em>kétszer</em><br>születik meg.</h2>
+      <p>Százéves neobarokk villa, újépítésű kortárs lakások. Nem az örökség ellen, hanem <em>általa</em>. A Szamos&nbsp;|&nbsp;Major ott teremt otthont, ahol Budapest zöldje és múltja egyetlen ponttá sűrűsödik.</p>
+      <p style="margin-top:12px;">Négy lakás. Négy természet. Egy karakter.</p>
+    </div>
+    <div class="m-stats">
+      <div class="stat reveal d1"><div class="stat-n">4<span> db</span></div><div class="stat-l">Újépítésű lakás</div></div>
+      <div class="stat reveal d2"><div class="stat-n">5<span> perc</span></div><div class="stat-l">Városmajor Park</div></div>
+      <div class="stat reveal d3"><div class="stat-n">XII<span>.</span></div><div class="stat-l">Kerület</div></div>
+      <div class="stat reveal d4"><div class="stat-n">2026</div><div class="stat-l">Tervezett átadás</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-rule"></div>
+
+<section id="epulet">
+  <div class="ep-visual">
+    <img src="img/1WbbIJhaDkotOVXEMIuobMzV0ksecmTGV.jpg" alt="Szamos Major épület nappal">
+  </div>
+  <div class="ep-text">
+    <div class="sec-label reveal">Az épületről</div>
+    <h2 class="reveal d1">Neobarokk villa<br>újjászületése</h2>
+    <p class="reveal d2">A XII. kerület szívében, a Városmajor és a Szamos utca sarkán álló különleges saroképület most külső és belső megújuláson megy keresztül. A gondosan felújított villa új szintjein négy modern, tágas otthon kap helyet.</p>
+    <p class="reveal d3">A projekt karakterét a történelmi atmoszféra, a minőségi kivitelezés és az utánozhatatlan zöld környezet harmonikus egysége adja. Hőszivattyús rendszer fűt és hűt egész évben — csendben, láthatatlanul. A kerten belül felszíni autóbeállók kerültek kialakításra.</p>
+    <div class="timeline reveal d4">
+      <div class="tl-item"><div class="tl-year">~1900</div><div class="tl-desc">Az épület születési éve — neobarokk saroképület a Városmajor közelében</div></div>
+      <div class="tl-item"><div class="tl-year">2025</div><div class="tl-desc">Homlokzat-felújítás, szerkezetépítés, 4 új lakás kialakítása indul</div></div>
+      <div class="tl-item"><div class="tl-year">2027</div><div class="tl-desc">Q1 átadás — kulcsra kész állapot, hőszivattyús rendszerrel</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="gal-hdr reveal">
+    <h2>A villa<br><em>minden szögből.</em></h2>
+    <p>Lapozz a nagy képen, vagy válassz a szalagból</p>
+    <div class="gal-filters">
+      <button class="gal-chip on" data-f="all">Mind</button>
+      <button class="gal-chip" data-f="d">☀ Nappal</button>
+      <button class="gal-chip" data-f="n">☾ Este</button>
+      <button class="gal-chip" data-f="b">⌂ Belső</button>
+    </div>
+  </div>
+  <div class="gal-stage-wrap reveal">
+    <div class="gal-stage" id="galStage">
+      <button class="gal-arrow gal-prev" id="galPrev" aria-label="Előző">←</button>
+      <button class="gal-arrow gal-next" id="galNext" aria-label="Következő">→</button>
+      <div class="gal-counter" id="galCounter"><b>Nappal</b> · 01</div>
+      <div class="gal-sweep"></div>
+    </div>
+  </div>
+  <div class="gal-strip-wrap reveal d1">
+    <div class="gal-strip" id="galStrip"></div>
+  </div>
+</section>
+
+<section id="apartments">
+  <div class="apt-hdr">
+    <div class="apt-hdr-ghost">4</div>
+    <p class="sec-label" style="justify-content:center;margin-bottom:14px;">A négy otthon</p>
+    <h2 class="reveal">Minden lakás<br>egy természeti elem.</h2>
+    <p class="reveal d1">← húzd jobbra a négy világ között →</p>
+  </div>
+
+  <div class="apt-scroll" id="aptScroll">
+
+    <div class="apt-panel" data-apt="lomb">
+      <div class="apt-vis">
+        <div class="apt-vis-tag">Alaprajz · katt a lakásoldalhoz</div>
+        <img loading="lazy" src="img/1PhYOglAe-WDK-A5Oz_9L0OUHLEFPegx3.jpg" alt="Lomb alaprajz">
+      </div>
+      <div class="apt-info">
+        <div class="apt-ghost">LOMB</div>
+        <div class="apt-type">Újépítésű lakás · 01</div>
+        <div class="apt-name">Lomb</div>
+        <div class="apt-specs">
+          <div class="apt-sp"><div class="apt-sp-val">146<sup>m²</sup></div><div class="apt-sp-lbl">Alapterület</div></div>
+          <div class="apt-sp"><div class="apt-sp-val">4</div><div class="apt-sp-lbl">Szoba</div></div>
+          <div class="apt-sp"><div class="apt-sp-val">12<sup>m²</sup></div><div class="apt-sp-lbl">Terasz</div></div>
+          <div class="apt-sp"><div class="apt-sp-val" style="font-size:1.2rem;">Tetőtéri</div><div class="apt-sp-lbl">Kialakítás</div></div>
+        </div>
+        <button class="apt-open" data-apt="">Lakásoldal megnyitása →</button>
+        <a href="#contact" class="apt-cta">Érdeklődöm</a>
+      </div>
+    </div>
+
+    <div class="apt-panel" data-apt="nap">
+      <div class="apt-vis">
+        <div class="apt-vis-tag">Alaprajz · katt a lakásoldalhoz</div>
+        <img loading="lazy" src="img/1Vm19YQ8qaeqSJmd8Zx5QNLLsJTetMa-B.jpg" alt="Nap alaprajz">
+      </div>
+      <div class="apt-info">
+        <div class="apt-ghost">NAP</div>
+        <div class="apt-type">Újépítésű lakás · 02</div>
+        <div class="apt-name">Nap</div>
+        <div class="apt-specs">
+          <div class="apt-sp"><div class="apt-sp-val">131<sup>m²</sup></div><div class="apt-sp-lbl">Alapterület</div></div>
+          <div class="apt-sp"><div class="apt-sp-val">4</div><div class="apt-sp-lbl">Szoba</div></div>
+          <div class="apt-sp"><div class="apt-sp-val">28<sup>m²</sup></div><div class="apt-sp-lbl">Terasz</div></div>
+          <div class="apt-sp"><div class="apt-sp-val" style="font-size:1.2rem;">Tetőtéri</div><div class="apt-sp-lbl">Kialakítás</div></div>
+        </div>
+        <button class="apt-open" data-apt="">Lakásoldal megnyitása →</button>
+        <a href="#contact" class="apt-cta">Érdeklődöm</a>
+      </div>
+    </div>
+
+    <div class="apt-panel sold" data-apt="harmat">
+      <div class="sold-ribbon">Eladva</div>
+      <div class="apt-vis">
+        <div class="apt-vis-tag">Alaprajz · katt a lakásoldalhoz</div>
+        <img loading="lazy" src="img/1L3zVVlEumU52nzIhEUzkV9Z02o703fRm.jpg" alt="Harmat alaprajz">
+      </div>
+      <div class="apt-info">
+        <div class="apt-ghost">HARMAT</div>
+        <div class="apt-type">Újépítésű lakás · 03</div>
+        <div class="apt-name">Harmat</div>
+        <div class="apt-specs">
+          <div class="apt-sp"><div class="apt-sp-val">98<sup>m²</sup></div><div class="apt-sp-lbl">Alapterület</div></div>
+          <div class="apt-sp"><div class="apt-sp-val">4</div><div class="apt-sp-lbl">Szoba</div></div>
+          <div class="apt-sp"><div class="apt-sp-val">16<sup>m²</sup></div><div class="apt-sp-lbl">Terasz</div></div>
+          <div class="apt-sp"><div class="apt-sp-val" style="font-size:1.2rem;">Tetőtéri</div><div class="apt-sp-lbl">Kialakítás</div></div>
+        </div>
+        <button class="apt-open" data-apt="">Lakásoldal megnyitása →</button>
+        <span class="apt-cta">Elkelt</span>
+      </div>
+    </div>
+
+    <div class="apt-panel" data-apt="boglar">
+      <div class="apt-vis">
+        <div class="apt-vis-tag">Alaprajz · katt a lakásoldalhoz</div>
+        <img loading="lazy" src="img/1eZSNBh_7IukLEUek025bAKnyHAdQh-lG.jpg" alt="Boglár alaprajz">
+      </div>
+      <div class="apt-info">
+        <div class="apt-ghost">BOGLÁR</div>
+        <div class="apt-type">Újépítésű lakás · 04</div>
+        <div class="apt-name">Boglár</div>
+        <div class="apt-specs">
+          <div class="apt-sp"><div class="apt-sp-val">42,7<sup>m²</sup></div><div class="apt-sp-lbl">Összesen</div></div>
+          <div class="apt-sp"><div class="apt-sp-val">35,4<sup>m²</sup></div><div class="apt-sp-lbl">Nettó</div></div>
+          <div class="apt-sp"><div class="apt-sp-val">7,3<sup>m²</sup></div><div class="apt-sp-lbl">Állógaléria</div></div>
+          <div class="apt-sp"><div class="apt-sp-val">2,3<sup>m²</sup></div><div class="apt-sp-lbl">Terasz</div></div>
+        </div>
+        <button class="apt-open" data-apt="">Lakásoldal megnyitása →</button>
+        <a href="#contact" class="apt-cta">Érdeklődöm</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="apt-dots" id="aptDots">
+    <div class="apt-dot on" data-p="0"></div>
+    <div class="apt-dot" data-p="1"></div>
+    <div class="apt-dot" data-p="2"></div>
+    <div class="apt-dot" data-p="3"></div>
+  </div>
+</section>
+
+<section id="videos">
+  <div class="vid-hdr reveal">
+    <h2>A projekt<br><em>filmre vetve</em></h2>
+    <p class="vid-sub">Négy valódi perspektíva a házról és a lakásokról</p>
+  </div>
+  <div class="vid-grid">
+    <div class="vid-col">
+      <div class="vid-panel wide reveal">
+        <div class="vid-tag"><b>01</b> · Nap lakás — AI bemutató</div>
+        <iframe src="https://drive.google.com/file/d/16hXz3s6kTOYf3xx2jdbyGYcLQvItuo76/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+        <a class="vid-ext" href="https://drive.google.com/file/d/16hXz3s6kTOYf3xx2jdbyGYcLQvItuo76/view" target="_blank" rel="noopener">↗ új lapon</a>
+      </div>
+      <div class="vid-panel wide reveal d1">
+        <div class="vid-tag"><b>02</b> · Nap lakás — AI bemutató II.</div>
+        <iframe src="https://drive.google.com/file/d/18yhn5xIz8c1dYpSqd4A-RR1mVCLGmA_u/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+        <a class="vid-ext" href="https://drive.google.com/file/d/18yhn5xIz8c1dYpSqd4A-RR1mVCLGmA_u/view" target="_blank" rel="noopener">↗ új lapon</a>
+      </div>
+    </div>
+    <div class="vid-col">
+      <div class="vid-panel tall reveal d1">
+        <div class="vid-tag"><b>03</b> · Séta a házban</div>
+        <iframe src="https://drive.google.com/file/d/1tMf6zxs_w3RslsODoTBdoHIdN-smc1YL/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+        <a class="vid-ext" href="https://drive.google.com/file/d/1tMf6zxs_w3RslsODoTBdoHIdN-smc1YL/view" target="_blank" rel="noopener">↗</a>
+      </div>
+      <div class="vid-panel tall reveal d2">
+        <div class="vid-tag"><b>04</b> · Séta a házban II.</div>
+        <iframe src="https://drive.google.com/file/d/1_u321vmRZK_pk9GE7tbcF3oCHkdAHS6Y/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+        <a class="vid-ext" href="https://drive.google.com/file/d/1_u321vmRZK_pk9GE7tbcF3oCHkdAHS6Y/view" target="_blank" rel="noopener">↗</a>
+      </div>
+    </div>
+  </div>
+  </section>
+
+<section id="loc">
+  <div class="loc-strip">
+    <div class="loc-b reveal"><div class="loc-v">5<span class="u">perc</span></div><div class="loc-l">Városmajor Park</div><div class="loc-d">gyalog, közvetlenül<br>az épület előtt</div></div>
+    <div class="loc-b reveal d1"><div class="loc-v">XII<span class="u">.</span></div><div class="loc-l">Kerület</div><div class="loc-d">Budapest egyik legpatinásabb<br>zöldövezeti negyede</div></div>
+    <div class="loc-b reveal d2"><div class="loc-v">61<span class="u">-es</span></div><div class="loc-l">Villamos</div><div class="loc-d">59-es és 17-es is<br>pár percre elérhető</div></div>
+    <div class="loc-b reveal d3"><div class="loc-v">Széll<span class="u">tér</span></div><div class="loc-l">Szomszédságban</div><div class="loc-d">5 perc gyalog<br>minden irányba</div></div>
+  </div>
+</section>
+
+<section id="park">
+  <div class="park-bg-grad"></div>
+  <div class="park-content">
+    <div class="park-l">
+      <div class="sec-label reveal" style="color:var(--gold2);">Városmajor megújul</div>
+      <h2 class="reveal d1">A park, amely<br><em>fejlődik</em><br>melleted.</h2>
+      <p class="reveal d2">Budapest egyik legrégebbi közparkja átfogó megújuláson megy keresztül. A Szamos&nbsp;|&nbsp;Major lakói egy fejlődő, élhetőbb zöld környezet közvetlen szomszédságában fognak élni.</p>
+    </div>
+    <div class="park-r">
+      <div class="park-item reveal">
+        <div class="park-ico"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
+        <div class="park-txt"><strong>Új vízfelület a park közepén</strong>Vízparti pihenőzónák, megújuló sétányok és játszóterek</div>
+      </div>
+      <div class="park-item reveal d1">
+        <div class="park-ico"><svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21h2.28c.92-2.02 2.27-3.93 4.9-5C13 14.29 13 11 17 8z"/></svg></div>
+        <div class="park-txt"><strong>Növekvő zöldfelület</strong>Faültetés, rehabilitáció, bővülő kerékpáros és gyalogos kapcsolatok</div>
+      </div>
+      <div class="park-item reveal d2">
+        <div class="park-ico"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+        <div class="park-txt"><strong>Közösségi terek és élő helyszínek</strong>Napozópadok, akadálymentesített utak, rendezvényhelyszínek</div>
+      </div>
+      <div class="park-item reveal d3">
+        <div class="park-ico"><svg viewBox="0 0 24 24"><path d="M13.49 5.48c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm-3.6 13.9l1-4.4 2.1 2v6h2v-7.5l-2.1-2 .6-3c1.3 1.5 3.3 2.5 5.5 2.5v-2c-1.9 0-3.5-1-4.3-2.4l-1-1.6c-.4-.6-1-1-1.7-1z"/></svg></div>
+        <div class="park-txt"><strong>Budapest Tenisz Centrum szomszédságában</strong>Sportpályák, futóútvonalak — aktív életmód garantálva</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-ghost">Szamos</div>
+  <div class="contact-inner">
+    <div class="contact-l reveal">
+      <h2>Érdekel<br>egy lakás?<br><em>Keress minket.</em></h2>
+      <p>Három elérhető lakás, három karakter — mindegyik az utolsó pillanatig egyedi. Ha komolyan gondolod, most érdemes szólni.</p>
+      <div class="c-info">
+        <div><span class="ci-l">Cím</span><span class="ci-v">Budapest XII., Városmajor u. — Szamos u. sarok</span></div>
+        <div><span class="ci-l">Értékesítés</span><span class="ci-v">bacstam | THE THREE</span></div>
+        <div><span class="ci-l">Átadás</span><span class="ci-v">2027 Q1</span></div>
+      </div>
+    </div>
+    <div class="c-form reveal d2">
+      <div class="form-row">
+        <div class="f-field"><label for="fn">Neve</label><input id="fn" type="text" placeholder="Kovács László"></div>
+        <div class="f-field"><label for="ft">Telefon</label><input id="ft" type="tel" placeholder="+36 XX XXX XXXX"></div>
+      </div>
+      <div class="f-field"><label for="fe">E-mail</label><input id="fe" type="email" placeholder="kovacs@email.hu"></div>
+      <div class="f-field">
+        <label for="fa">Érdeklődés</label>
+        <div class="sel-wrap">
+          <select id="fa">
+            <option value="">Válassz lakást...</option>
+            <option>Lomb — 146,8 m² · 4 szoba</option>
+            <option>Nap — 131,5 m² · 4 szoba</option>
+            <option disabled>Harmat — ELADVA</option>
+            <option>Boglár — 42,7 m² · galériás</option>
+            <option>Nem tudom még</option>
+          </select>
+        </div>
+      </div>
+      <div class="f-field"><label for="fm">Üzenet (opcionális)</label><textarea id="fm" placeholder="Mikor érne rá egy személyes találkozóra?"></textarea></div>
+      <button class="submit-btn" id="sendBtn" type="button"><span>Üzenet küldése →</span></button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-brand">Szamos <span class="sep">|</span> Major</div>
+  <div class="f-copy">© 2026 &nbsp;·&nbsp; bacstam | THE THREE &nbsp;·&nbsp; Budapest XII.</div>
+  <ul class="f-links">
+    <li><a href="https://drive.google.com/file/d/1wQ4KptDKsShYcMzsHZZ1DE5jFPVpuV2Y/view" target="_blank" rel="noopener">Műszaki leírás ↗</a></li>
+    <li><a href="#">Adatkezelés</a></li>
+    <li><a href="#">bacstam.hu</a></li>
+  </ul>
+</footer>
+
+<script>
+const cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
+let mx=0,my=0,rx=0,ry=0;
+if(window.matchMedia('(pointer:fine)').matches){
+  cur.style.display='block';ring.style.display='block';
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
+  (function loop(){rx+=(mx-rx)*.1;ry+=(my-ry)*.1;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(loop);})();
+  document.querySelectorAll('a,button,.apt-dot').forEach(el=>{
+    el.addEventListener('mouseenter',()=>ring.style.transform='translate(-50%,-50%) scale(1.7)');
+    el.addEventListener('mouseleave',()=>ring.style.transform='translate(-50%,-50%) scale(1)');
+  });
+}
+const nav=document.getElementById('mainNav');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>window.innerHeight*0.7);},{passive:true});
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on');}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+window.addEventListener('scroll',()=>{
+  const y=window.scrollY;
+  const hb=document.querySelector('.hero-body');
+  if(hb)hb.style.transform=`translateY(${y*.28}px)`;
+},{passive:true});
+/* ═══ GALLERY — az összes render, szűrhető ═══ */
+const D=[['K1','1QreDJQe7oTYh0hF8V8cK5Orh6Q4uqVLg'],['K2','1iZWbQQjel1780NqQg9oZr5jlFaqZgs1s'],['K3','1Jq__5kPwjx_c-d666n6itN8n3Sn7I-_W'],['K4','1US9gz2OPkV24l9gw7XY9zifQbekKXspd'],['K5','1p2fB3QB09UyWV-1-x6qz5YnvZPE9tyHN'],['K6','1pVE7h4lMV9El58A66HnJQ7Qc48kGE2aS'],['K7','1pSe5QKXCx8HUxnGQebhesyRkh1z2Glx2'],['K8','19Z-GnyK35R83sG7Ua2qMyNaKOswCrmuj'],['K9','1WbbIJhaDkotOVXEMIuobMzV0ksecmTGV'],['K10','1Vlx6ZZbe6xD4rpZaWtryj0-qWefmmJbS'],['K11','1gkM6YJ1CPPMCdawcGoKNQduXqL5oOIjB'],['K12','1WaJSzJZsVIds1ScAWsPMICJdJ9xjRmTG'],['K13','191DGNK5as8FdE0p0XjUsmbmLmjfP9IY4'],['K14','11QyVerg6zCAszJpAK_v4wJ6BMs8gxrNb'],['K15','1U_9N9zNTh5oZ6KWPrLDvNtU6mRL5cBXY'],['K18','18VG-7c4iSPIE8D8-FyH34CJone5NhGQY'],['K19','13Q0FvwIWbGg4SdCIwpcsLKYFE_EvFXzf']];
+const N=[['E1','1xuiBN-Ih1z2l6NRamGGEi_2ogPrLJb6B'],['E2','1IMQNomavVxgQlpkTtbwsQs00SH0FLBRI'],['E3','11eh__ffIRytOZxduFFpvJ6fAtJeXT9LQ'],['E4','172gT-r-ThPho4TlceSbe_Wsk4ABM_3fM'],['E5','15cnuA3OipSTvFWw-AyCjI_2Cbub_7z0I'],['E6','1cMVUWxcsbNzES3m0aDbqKxWazMBIYPZz'],['E7','1oTbsDoK3FCZKDQShNwczKNRwmAqBpcG9'],['E8','1GYxkXf64B0FPR9NJkjiMzZS8C4qAX8oS'],['E9','15oUL2QgylJ9DxngX8F9mBcSnrw21xPT8'],['E10','12lfcK0j_NeFK_D7pkVj5G8zcgzyZwIbp'],['E11','1Tmplc1v_xt5eP8WeCksOn-6Mi9JNU5k8'],['E12','1j88NVAUISHtiAXL8shyazttpqG_T0Mjq'],['E13','1PXNgtIt52E_pLOK6wEQ_tYh7mPWIxZrP'],['E14','1FLchU71BfZfjvoGUvWVLHGfnOZzDEHps'],['E15','1xcF101nDKKQKks79fFhU_lsKqCSaxdEy'],['E16','1yfgpFljjh6_rq1kJPhLZz7hPAUVsWlHh'],['E17','1EDB5FEExXQonVQWuIwHuLXonVXVpObzd'],['E18','1Bmu0H_o3Vv82CkfulqP-U06ybcXiEMXY']];
+const B=[['B1','1vgdEhcToTCEWvhZ-tKvZm5ritd-qnbAt'],['B2','1JGd5N1FdOG8sXnN2af_OxuAdIxn4kSrt'],['B3','1uHi3EcGs8vQaQPFNBRrohv7tLCJpTbil'],['B4','1l6kwHI1kh41gUp5NEY-lKwI1-43AGU6L'],['B5','1iOXAUCMk8QHDr6iITRLyZIYUgFOycuxT'],['B6','1p3TrHe9Ql4xmjU_62dR38Eo0_fFUny3b'],['B7','1xwLmsOsWBX5n9WbZBlNPVmxwQ-aw29Sk'],['B8','1sS_rYcUVSi4-GcdDSYj_JgMC0gyOMjVI'],['B9','10ATUgcEDUXamNdeR6hNOMHk4wX5odcfM'],['B10','1-JhePuhkfhjbCgo7jAL7HOLvHZGtQ0vJ'],['B11','19F1yy8C54YkzZPZQe7N-SPHOhzZ2lTdQ'],['B12','1062Y6jWrNyw_p6POjC2TF-WlzGal6aRE']];
+const ALL=[...D.map(x=>({l:x[0],id:x[1],t:'d'})),...N.map(x=>({l:x[0],id:x[1],t:'n'})),...B.map(x=>({l:x[0],id:x[1],t:'b'}))];
+const thumb=(id,w)=>`img/${id}.jpg`;
+const stage=document.getElementById('galStage');
+const strip=document.getElementById('galStrip');
+const counter=document.getElementById('galCounter');
+let filt='all', order=ALL.map((_,i)=>i), gi=0;
+const stageImgs={};
+function visList(){return filt==='all'?ALL.map((_,i)=>i):ALL.map((x,i)=>x.t===filt?i:-1).filter(i=>i>=0);}
+function ensureStage(i){
+  if(stageImgs[i])return;
+  const im=document.createElement('img');
+  im.dataset.i=i;im.loading='lazy';im.src=thumb(ALL[i].id,2000);im.alt=ALL[i].l;
+  stage.appendChild(im);stageImgs[i]=im;
+}
+let animT=null;
+function show(i,dir=1){
+  if(i===gi&&stage.querySelector('img.act'))return;
+  const prev=stage.querySelector('img.act');
+  gi=i;
+  ensureStage(gi);
+  const lst=visList();
+  const pos=lst.indexOf(gi);
+  if(pos>=0){ensureStage(lst[(pos+1)%lst.length]);}
+  const cur=stageImgs[gi];
+  if(animT)clearTimeout(animT);
+  stage.querySelectorAll('img').forEach(im=>{
+    if(im!==cur&&im!==prev)im.classList.remove('act','out','in-next','in-prev','kb');
+  });
+  if(prev&&prev!==cur){
+    prev.classList.remove('act','kb','in-next','in-prev');
+    prev.classList.add('out');
+  }
+  cur.classList.remove('out','kb','in-next','in-prev');
+  void cur.offsetWidth;
+  cur.classList.add('act',dir>0?'in-next':'in-prev');
+  stage.classList.remove('sweep-r','sweep-l');
+  void stage.offsetWidth;
+  stage.classList.add(dir>0?'sweep-r':'sweep-l');
+  animT=setTimeout(()=>{
+    cur.classList.remove('in-next','in-prev');
+    cur.classList.add('kb');
+    if(prev&&prev!==cur)prev.classList.remove('out');
+    stage.classList.remove('sweep-r','sweep-l');
+  },880);
+  const it=ALL[gi];
+  counter.innerHTML=`<b>${it.t==='d'?'☀ Nappal':it.t==='n'?'☾ Este':'⌂ Belső'}</b> · ${it.l}`;
+  strip.querySelectorAll('.gal-th').forEach(th=>{
+    const on=+th.dataset.i===gi;
+    th.classList.toggle('on',on);
+    // CSAK a bélyegkép-csíkot görgetjük vízszintesen (nem az oldalt). A korábbi
+    // th.scrollIntoView betöltéskor lerántotta a teljes oldalt a galériához.
+    if(on){
+      const d=(th.getBoundingClientRect().left-strip.getBoundingClientRect().left)-(strip.clientWidth-th.clientWidth)/2;
+      strip.scrollBy({left:d,behavior:'smooth'});
+    }
+  });
+}
+function step(dir){
+  const lst=visList();
+  let pos=lst.indexOf(gi);
+  if(pos<0)pos=0;
+  show(lst[(pos+dir+lst.length)%lst.length],dir);
+}
+ALL.forEach((x,i)=>{
+  const th=document.createElement('div');
+  th.className='gal-th';th.dataset.i=i;th.dataset.t=x.t;
+  th.innerHTML=`<img loading="lazy" src="${thumb(x.id,400)}" alt="${x.l}"><span class="th-n">${x.l}</span>`;
+  th.addEventListener('click',()=>{const lst=visList();show(i,lst.indexOf(i)>=lst.indexOf(gi)?1:-1);});
+  strip.appendChild(th);
+});
+document.getElementById('galPrev').addEventListener('click',()=>step(-1));
+document.getElementById('galNext').addEventListener('click',()=>step(1));
+document.querySelectorAll('.gal-chip').forEach(ch=>{
+  ch.addEventListener('click',()=>{
+    document.querySelectorAll('.gal-chip').forEach(c=>c.classList.remove('on'));
+    ch.classList.add('on');
+    filt=ch.dataset.f;
+    strip.querySelectorAll('.gal-th').forEach(th=>th.classList.toggle('hidden',filt!=='all'&&th.dataset.t!==filt));
+    const lst=visList();
+    if(!lst.includes(gi))show(lst[0],1);
+  });
+});
+let gsx=0;
+stage.addEventListener('touchstart',e=>{gsx=e.touches[0].pageX;},{passive:true});
+stage.addEventListener('touchend',e=>{
+  const dx=e.changedTouches[0].pageX-gsx;
+  if(Math.abs(dx)>50)step(dx<0?1:-1);
+},{passive:true});
+show(11,1);
+
+let aptDragDist=0;
+const sc=document.getElementById('aptScroll');
+const dots=document.querySelectorAll('.apt-dot');
+let dg=false,sx=0,sl=0;
+sc.addEventListener('mousedown',e=>{dg=true;aptDragDist=0;sx=e.pageX-sc.offsetLeft;sl=sc.scrollLeft;});
+window.addEventListener('mouseup',()=>dg=false);
+window.addEventListener('mousemove',e=>{if(!dg)return;e.preventDefault();const mvx=e.pageX-sc.offsetLeft-sx;aptDragDist=Math.max(aptDragDist,Math.abs(mvx));sc.scrollLeft=sl-mvx*1.4;});
+let tx=0,tl=0;
+sc.addEventListener('touchstart',e=>{tx=e.touches[0].pageX;tl=sc.scrollLeft;},{passive:true});
+sc.addEventListener('touchmove',e=>{sc.scrollLeft=tl-(e.touches[0].pageX-tx);},{passive:true});
+sc.addEventListener('scroll',()=>{
+  const i=Math.round(sc.scrollLeft/window.innerWidth);
+  dots.forEach((d,j)=>d.classList.toggle('on',i===j));
+},{passive:true});
+dots.forEach(d=>d.addEventListener('click',()=>{sc.scrollTo({left:+d.dataset.p*window.innerWidth,behavior:'smooth'});}));
+
+/* panel gombok + alaprajz-katt (drag-védelem) */
+document.querySelectorAll('.apt-panel').forEach(p=>{
+  const key=p.dataset.apt;
+  p.querySelectorAll('.apt-open').forEach(b=>{b.dataset.apt=key;b.addEventListener('click',()=>{location.href=key+'.html';});});
+  const vis=p.querySelector('.apt-vis');
+  if(vis)vis.addEventListener('click',()=>{if(aptDragDist<8)location.href=key+'.html';});
+});
+
+/* Kapcsolati űrlap → közös email_service (email.bacstam.hu). A lead a hello@szamosmajor.hu-ra fut be. */
+const EMAIL_API='https://email.bacstam.hu/api/sendemail';
+const OWNER_EMAIL='hello@szamosmajor.hu';
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('sendBtn').addEventListener('click',async()=>{
+  const b=document.getElementById('sendBtn');
+  const span=b.querySelector('span');
+  const name=document.getElementById('fn').value.trim();
+  const phone=document.getElementById('ft').value.trim();
+  const email=document.getElementById('fe').value.trim();
+  const apt=document.getElementById('fa').value.trim();
+  const msg=document.getElementById('fm').value.trim();
+  // Minimális ellenőrzés
+  if(!name||!email||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){
+    span.textContent='Adj meg nevet és érvényes e-mailt';
+    b.style.borderColor='#d48484';b.style.color='#d48484';
+    return;
+  }
+  if(b.dataset.sending==='1'||b.dataset.sent==='1')return;
+  b.dataset.sending='1';
+  span.textContent='Küldés…';
+  b.style.borderColor='';b.style.color='';
+  const rows=[['Név',name],['Telefon',phone||'—'],['E-mail',email],['Érdeklődés',apt||'—'],['Üzenet',msg||'—']]
+    .map(r=>`<tr><td style="padding:6px 14px 6px 0;color:#6b6b58;font-size:13px">${esc(r[0])}</td><td style="padding:6px 0;color:#111;font-size:14px">${esc(r[1])}</td></tr>`).join('');
+  const ownerHtml=`<div style="font-family:Arial,sans-serif"><h2 style="color:#111">Új érdeklődés — Szamos | Major</h2><table style="border-collapse:collapse">${rows}</table></div>`;
+  const customerHtml=`<div style="font-family:Arial,sans-serif;color:#222"><p>Kedves ${esc(name)}!</p><p>Köszönjük érdeklődését a <b>Szamos | Major</b> projekt iránt. Üzenetét megkaptuk, hamarosan felvesszük Önnel a kapcsolatot.</p><p style="color:#6b6b58;font-size:13px">Ez egy automatikus visszaigazolás.</p><p>Üdvözlettel,<br>bacstam | THE THREE</p></div>`;
+  try{
+    const res=await fetch(EMAIL_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+      fromEmail:email,toEmail:OWNER_EMAIL,company:'Szamos | Major',title:'Új érdeklődés',text:ownerHtml,verify:customerHtml
+    })});
+    let ok=res.ok;
+    try{const d=await res.json();if(d&&d.success===false)ok=false;}catch(e){}
+    if(!ok)throw new Error('send failed');
+    b.dataset.sent='1';
+    span.textContent='Elküldve ✓';
+    b.style.borderColor='#6db86d';b.style.color='#6db86d';
+  }catch(e){
+    span.textContent='Hiba — próbáld újra';
+    b.style.borderColor='#d48484';b.style.color='#d48484';
+  }finally{
+    b.dataset.sending='0';
+  }
+});
+
+
+
+</script>
+
+<script>
+/* ═══ ŐSZI LEVELEK — egérrel terelhető ═══ */
+(function(){
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const cv=document.createElement('canvas');
+cv.id='leafCanvas';
+cv.style.cssText='position:fixed;inset:0;pointer-events:none;z-index:240;';
+document.body.appendChild(cv);
+const ctx=cv.getContext('2d');
+let W,H;
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;}
+rs();addEventListener('resize',rs);
+const COLORS=['#c9a84c','#b3762f','#9a5f28','#a8842f','#8a6a2c'];
+const N=Math.min(30,Math.floor(innerWidth/48));
+const leaves=[];
+function mk(top){
+  return{x:Math.random()*W,y:top?-20-Math.random()*40:Math.random()*H,
+    s:5+Math.random()*8,a:Math.random()*Math.PI*2,
+    spin:(Math.random()-.5)*.04,vy:.35+Math.random()*.7,
+    vx:0,ph:Math.random()*Math.PI*2,sw:.3+Math.random()*.6,
+    c:COLORS[Math.floor(Math.random()*COLORS.length)],
+    o:.35+Math.random()*.35};
+}
+for(let i=0;i<N;i++)leaves.push(mk(false));
+let wind=0,windT=0,mx=-999,my=-999,pmx=-999;
+addEventListener('mousemove',e=>{
+  if(pmx>-999)windT+=Math.max(-2,Math.min(2,(e.clientX-pmx)*.012));
+  pmx=e.clientX;mx=e.clientX;my=e.clientY;
+},{passive:true});
+addEventListener('touchmove',e=>{mx=e.touches[0].clientX;my=e.touches[0].clientY;},{passive:true});
+function leaf(l){
+  ctx.save();
+  ctx.translate(l.x,l.y);
+  ctx.rotate(l.a);
+  ctx.globalAlpha=l.o;
+  ctx.fillStyle=l.c;
+  const s=l.s;
+  ctx.beginPath();
+  ctx.moveTo(0,-s);
+  ctx.bezierCurveTo(s*.85,-s*.25,s*.75,s*.55,0,s);
+  ctx.bezierCurveTo(-s*.75,s*.55,-s*.85,-s*.25,0,-s);
+  ctx.fill();
+  ctx.globalAlpha=l.o*.55;
+  ctx.strokeStyle='#5a4318';
+  ctx.lineWidth=.6;
+  ctx.beginPath();ctx.moveTo(0,-s*.7);ctx.lineTo(0,s*.8);ctx.stroke();
+  ctx.restore();
+}
+function tick(){
+  ctx.clearRect(0,0,W,H);
+  windT*=.96;
+  wind+=(windT-wind)*.06;
+  for(const l of leaves){
+    l.ph+=.02;
+    l.vx+=(wind+Math.sin(l.ph)*l.sw*.28-l.vx)*.05;
+    /* kurzor-lökés */
+    const dx=l.x-mx,dy=l.y-my,d2=dx*dx+dy*dy;
+    if(d2<12000){const d=Math.sqrt(d2)||1,f=(1-d/110)*1.6;l.vx+=dx/d*f;l.vy+=dy/d*f*.4;}
+    l.vy+=( (0.35+l.sw*.5) - l.vy )*.03;
+    l.x+=l.vx;l.y+=l.vy;
+    l.a+=l.spin+l.vx*.006;
+    if(l.y>H+30||l.x<-40||l.x>W+40)Object.assign(l,mk(true));
+    leaf(l);
+  }
+  requestAnimationFrame(tick);
+}
+tick();
+})();
+</script>
+</body>
+</html>
