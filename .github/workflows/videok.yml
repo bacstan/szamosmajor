@@ -1,0 +1,31 @@
+name: Videók letöltése
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [teszt]
+    paths:
+      - scripts/videok.txt
+      - scripts/videok.sh
+      - .github/workflows/videok.yml
+
+permissions:
+  contents: write
+
+jobs:
+  videok:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Eszközök
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q gdown
+      - name: Videók letöltése és tömörítése
+        run: bash scripts/videok.sh
+      - name: Mentés a tárolóba
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add video
+          git diff --cached --quiet || (git commit -m "Videók a saját tárhelyre" && git push)
