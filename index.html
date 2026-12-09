@@ -198,6 +198,7 @@ nav.scrolled .nav-links a{color:var(--stone);}
 .vid-panel.wide{aspect-ratio:16/9;}
 .vid-panel.tall{aspect-ratio:9/16;}
 .vid-panel iframe{position:absolute;inset:0;width:100%;height:100%;border:none;}
+.vid-panel video{position:absolute;inset:0;width:100%;height:100%;border:none;background:#0a120a;object-fit:contain;}
 .play-btn{width:62px;height:62px;border:1.5px solid rgba(201,168,76,.7);border-radius:50%;background:rgba(8,13,8,.45);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;transition:transform .3s,border-color .3s;}
 .vid-panel:hover .play-btn{transform:scale(1.14);border-color:var(--gold2);}
 .play-arrow{width:0;height:0;border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent var(--gold2);margin-left:4px;}
@@ -538,25 +539,21 @@ footer{background:var(--dark);border-top:1px solid rgba(154,122,44,.15);padding:
     <div class="vid-col">
       <div class="vid-panel wide reveal">
         <div class="vid-tag"><b>01</b> · Nap lakás — AI bemutató</div>
-        <iframe src="https://drive.google.com/file/d/16hXz3s6kTOYf3xx2jdbyGYcLQvItuo76/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
-        <a class="vid-ext" href="https://drive.google.com/file/d/16hXz3s6kTOYf3xx2jdbyGYcLQvItuo76/view" target="_blank" rel="noopener">↗ új lapon</a>
+        <video controls playsinline preload="none" poster="video/nap-1.jpg"><source src="video/nap-1.mp4" type="video/mp4"></video>
       </div>
       <div class="vid-panel wide reveal d1">
         <div class="vid-tag"><b>02</b> · Nap lakás — AI bemutató II.</div>
-        <iframe src="https://drive.google.com/file/d/18yhn5xIz8c1dYpSqd4A-RR1mVCLGmA_u/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
-        <a class="vid-ext" href="https://drive.google.com/file/d/18yhn5xIz8c1dYpSqd4A-RR1mVCLGmA_u/view" target="_blank" rel="noopener">↗ új lapon</a>
+        <video controls playsinline preload="none" poster="video/nap-2.jpg"><source src="video/nap-2.mp4" type="video/mp4"></video>
       </div>
     </div>
     <div class="vid-col">
       <div class="vid-panel tall reveal d1">
         <div class="vid-tag"><b>03</b> · Séta a házban</div>
-        <iframe src="https://drive.google.com/file/d/1tMf6zxs_w3RslsODoTBdoHIdN-smc1YL/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
-        <a class="vid-ext" href="https://drive.google.com/file/d/1tMf6zxs_w3RslsODoTBdoHIdN-smc1YL/view" target="_blank" rel="noopener">↗</a>
+        <video controls playsinline preload="none" poster="video/seta-1.jpg"><source src="video/seta-1.mp4" type="video/mp4"></video>
       </div>
       <div class="vid-panel tall reveal d2">
         <div class="vid-tag"><b>04</b> · Séta a házban II.</div>
-        <iframe src="https://drive.google.com/file/d/1_u321vmRZK_pk9GE7tbcF3oCHkdAHS6Y/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
-        <a class="vid-ext" href="https://drive.google.com/file/d/1_u321vmRZK_pk9GE7tbcF3oCHkdAHS6Y/view" target="_blank" rel="noopener">↗</a>
+        <video controls playsinline preload="none" poster="video/seta-2.jpg"><source src="video/seta-2.mp4" type="video/mp4"></video>
       </div>
     </div>
   </div>
