@@ -57,6 +57,11 @@ nav.scrolled .nav-links a{color:var(--stone);}
 .hero-media img{width:100%;height:100%;object-fit:cover;display:block;}
 .hero-media::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(8,13,8,.85) 0%,rgba(8,13,8,.15) 50%,rgba(8,13,8,.4) 100%);}
 .hero-body{position:relative;z-index:3;width:100%;padding:0 60px 70px;}
+/* Parallax: ahol a böngésző tudja, a görgetéshez kötött mozgást maga a böngésző végzi (telefonon is sima). */
+@supports (animation-timeline:scroll()){
+  .hero-body{animation:heroPar linear both;animation-timeline:scroll(root);animation-range:0 100vh;will-change:transform;}
+  @keyframes heroPar{from{transform:translateY(0)}to{transform:translateY(28vh)}}
+}
 .hero-eyebrow{font-size:.58rem;letter-spacing:.45em;text-transform:uppercase;color:var(--gold2);margin-bottom:20px;opacity:0;transform:translateY(16px);animation:fadeUp .9s ease .5s forwards;}
 .hero-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(4rem,11vw,12rem);font-weight:300;line-height:.88;color:#f5f0e6;opacity:0;transform:translateY(40px);animation:fadeUp 1.2s ease .8s forwards;text-shadow:0 4px 50px rgba(0,0,0,.5);}
 .hero-h1 .sep{color:var(--gold2);font-style:italic;display:inline-block;transform:scaleX(.55);}
@@ -660,13 +665,14 @@ const nav=document.getElementById('mainNav');
 window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>window.innerHeight*0.7);},{passive:true});
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on');}),{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
-/* Telefonon a görgetéshez kötött elmozdítás akadozik, ezért csak egeres eszközön fut. */
-const FINE=window.matchMedia('(pointer:fine)').matches;
-window.addEventListener('scroll',()=>{
-  const y=window.scrollY;
-  const hb=document.querySelector('.hero-body');
-  if(hb&&FINE)hb.style.transform=`translateY(${y*.28}px)`;
-},{passive:true});
+/* Parallax tartalék régebbi böngészőkhöz: képkockánként egyszer számol, hogy ne akadozzon. */
+if(!(window.CSS&&CSS.supports&&CSS.supports('animation-timeline:scroll()'))){
+  const hb=document.querySelector('.hero-body');let tick=false;
+  if(hb)window.addEventListener('scroll',()=>{
+    if(tick)return;tick=true;
+    requestAnimationFrame(()=>{tick=false;const y=window.scrollY;if(y<innerHeight*1.2)hb.style.transform=`translate3d(0,${y*.28}px,0)`;});
+  },{passive:true});
+}
 /* ═══ GALLERY — az összes render, szűrhető ═══ */
 const D=[['K1','1QreDJQe7oTYh0hF8V8cK5Orh6Q4uqVLg'],['K2','1iZWbQQjel1780NqQg9oZr5jlFaqZgs1s'],['K3','1Jq__5kPwjx_c-d666n6itN8n3Sn7I-_W'],['K4','1US9gz2OPkV24l9gw7XY9zifQbekKXspd'],['K5','1p2fB3QB09UyWV-1-x6qz5YnvZPE9tyHN'],['K6','1pVE7h4lMV9El58A66HnJQ7Qc48kGE2aS'],['K7','1pSe5QKXCx8HUxnGQebhesyRkh1z2Glx2'],['K8','19Z-GnyK35R83sG7Ua2qMyNaKOswCrmuj'],['K9','1WbbIJhaDkotOVXEMIuobMzV0ksecmTGV'],['K10','1Vlx6ZZbe6xD4rpZaWtryj0-qWefmmJbS'],['K11','1gkM6YJ1CPPMCdawcGoKNQduXqL5oOIjB'],['K12','1WaJSzJZsVIds1ScAWsPMICJdJ9xjRmTG'],['K13','191DGNK5as8FdE0p0XjUsmbmLmjfP9IY4'],['K14','11QyVerg6zCAszJpAK_v4wJ6BMs8gxrNb'],['K15','1U_9N9zNTh5oZ6KWPrLDvNtU6mRL5cBXY'],['K18','18VG-7c4iSPIE8D8-FyH34CJone5NhGQY'],['K19','13Q0FvwIWbGg4SdCIwpcsLKYFE_EvFXzf']];
 const N=[['E1','1xuiBN-Ih1z2l6NRamGGEi_2ogPrLJb6B'],['E2','1IMQNomavVxgQlpkTtbwsQs00SH0FLBRI'],['E3','11eh__ffIRytOZxduFFpvJ6fAtJeXT9LQ'],['E4','172gT-r-ThPho4TlceSbe_Wsk4ABM_3fM'],['E5','15cnuA3OipSTvFWw-AyCjI_2Cbub_7z0I'],['E6','1cMVUWxcsbNzES3m0aDbqKxWazMBIYPZz'],['E7','1oTbsDoK3FCZKDQShNwczKNRwmAqBpcG9'],['E8','1GYxkXf64B0FPR9NJkjiMzZS8C4qAX8oS'],['E9','15oUL2QgylJ9DxngX8F9mBcSnrw21xPT8'],['E10','12lfcK0j_NeFK_D7pkVj5G8zcgzyZwIbp'],['E11','1Tmplc1v_xt5eP8WeCksOn-6Mi9JNU5k8'],['E12','1j88NVAUISHtiAXL8shyazttpqG_T0Mjq'],['E13','1PXNgtIt52E_pLOK6wEQ_tYh7mPWIxZrP'],['E14','1FLchU71BfZfjvoGUvWVLHGfnOZzDEHps'],['E15','1xcF101nDKKQKks79fFhU_lsKqCSaxdEy'],['E16','1yfgpFljjh6_rq1kJPhLZz7hPAUVsWlHh'],['E17','1EDB5FEExXQonVQWuIwHuLXonVXVpObzd'],['E18','1Bmu0H_o3Vv82CkfulqP-U06ybcXiEMXY']];
