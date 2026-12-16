@@ -11,7 +11,7 @@ A Szamos | Major projekt weboldala. Sima statikus oldal, build lépés nincs.
 | `index.html` | Főoldal (a 2026. szept. 30-i éles változat, változtatás nélkül) |
 | `lomb.html`, `nap.html`, `harmat.html`, `boglar.html` | Lakásoldalak. A képek helyi fájlból töltődnek, ha hiányoznak, a Drive-os változat jön be helyettük |
 | `katalogus/` | Új katalógus az érvényes árakkal (2026. dec. 9.) |
-| `nap-ajanlat/` | Zártkörű Nap-ajánlat, kóddal nyílik (kód: NAP31, `?k=NAP31` linkkel egy kattintás). 260 M Ft, 2026. dec. 31-ig. Nincs belinkelve, noindex (2026. dec. 16.) |
+| `nap-ajanlat/` | Zártkörű Nap-ajánlat, kóddal nyílik (kód: NAP31, `?k=NAP31` linkkel egy kattintás). 270 M Ft, 2026. dec. 31-ig. Nincs belinkelve, noindex (2026. dec. 16.) |
 | `img/`, `img/t/` | Képek és bélyegképek. A „Képek letöltése" GitHub Action tölti fel őket |
 | `scripts/kepek.txt` | A szükséges képek Drive-azonosítói |
 
