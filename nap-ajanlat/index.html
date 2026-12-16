@@ -156,6 +156,29 @@ footer{background:#080d08;padding:30px 48px;display:flex;align-items:center;just
 .f-c a{color:var(--gold2);text-decoration:none;}
 .expired .price,.expired .price-old,.expired .per{opacity:.35;}
 
+
+/* ═══ MEGTEKINTÉS ŰRLAP ═══ */
+#megtekintes{scroll-margin-top:70px;}
+.req{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start;}
+.req h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.12;}
+.req h2 em{font-style:italic;color:var(--ac);filter:brightness(.8);}
+.req p{font-size:.74rem;line-height:2;color:var(--stone);margin-top:16px;}
+#reqForm{display:flex;flex-direction:column;gap:16px;background:var(--paper);border:1px solid var(--line);padding:30px 28px;}
+#reqForm label{display:flex;flex-direction:column;gap:7px;font-size:.56rem;letter-spacing:.22em;text-transform:uppercase;color:var(--stone);}
+#reqForm label span{letter-spacing:.08em;text-transform:none;opacity:.8;}
+#reqForm input,#reqForm select,#reqForm textarea{font-family:'DM Mono',monospace;font-size:.9rem;letter-spacing:0;text-transform:none;color:var(--ink);background:#fff;border:1px solid rgba(28,28,20,.22);padding:13px 12px;border-radius:0;outline:none;width:100%;-webkit-appearance:none;appearance:none;}
+#reqForm select{background-image:linear-gradient(45deg,transparent 50%,var(--stone) 50%),linear-gradient(135deg,var(--stone) 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 13px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px;}
+#reqForm input:focus,#reqForm select:focus,#reqForm textarea:focus{border-color:var(--gold);}
+#reqForm input.bad{border-color:#b5543a;}
+#reqForm .btn{margin-top:6px;cursor:pointer;font-family:'DM Mono',monospace;}
+#reqForm .btn[disabled]{opacity:.6;cursor:default;}
+.r-msg{font-size:.66rem;line-height:1.8;min-height:1.2em;color:var(--stone);}
+.r-msg.ok{color:#3f7a3f;}
+.r-msg.err{color:#b5543a;}
+.m .req{grid-template-columns:1fr;gap:30px;}
+.m #reqForm{padding:24px 18px;}
+.m #reqForm input,.m #reqForm select,.m #reqForm textarea{font-size:16px;}
+
 /* ═══ NÉZETVÁLTÓ (telefon / asztal) ═══ */
 #view{position:fixed;right:14px;bottom:14px;z-index:800;display:flex;background:rgba(8,13,8,.82);backdrop-filter:blur(6px);border:1px solid rgba(201,168,76,.35);}
 #view button{font-family:'DM Mono',monospace;font-size:.5rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(245,240,230,.7);background:none;border:none;padding:10px 11px;cursor:pointer;}
@@ -239,7 +262,7 @@ html.fm nav{max-width:430px;margin:0 auto;}
       <p>Elkezdődött a homlokzat, és a ház már most gyönyörű. Ebből az alkalomból a Nap lakást egyedi áron kínáljuk azoknak, akik már érdeklődtek a Szamos | Major iránt. Az ajánlat egyetlen lakásra szól, és 2026. december 31-ig érvényes.</p>
       <p class="note">A XII. kerületben az új építésű lakások átlagos négyzetméterára 2026 első negyedévében 3 millió Ft felett volt (forrás: economx.hu, 2026. április).</p>
       <div class="btns">
-        <a class="btn" href="mailto:hello@szamosmajor.hu?subject=Nap%20lak%C3%A1s%20%E2%80%93%20megtekint%C3%A9st%20k%C3%A9rek%20(NAP31)&body=Kedves%20Cintia!%0A%0AA%20Nap%20lak%C3%A1s%20z%C3%A1rtk%C3%B6r%C5%B1%20aj%C3%A1nlata%20%C3%A9rdekel%2C%20megtekint%C3%A9st%20k%C3%A9rek.%0A%0AN%C3%A9v%3A%0ATelefon%3A%0AAlkalmas%20id%C5%91pont%3A%0A">Megtekintést kérek</a>
+        <a class="btn" href="#megtekintes">Megtekintést kérek</a>
         <a class="btn o" href="tel:+36706309603">Hívás · +36 70 630 9603</a>
       </div>
     </div>
@@ -319,6 +342,35 @@ html.fm nav{max-width:430px;margin:0 auto;}
   </div>
 </section>
 
+<!-- ═══ MEGTEKINTÉS KÉRÉSE ═══ -->
+<section class="sec" id="megtekintes">
+  <div class="wrap req">
+    <div class="reveal">
+      <div class="lbl">Megtekintés</div>
+      <h2>Kérjen időpontot,<br><em>visszahívjuk.</em></h2>
+      <p>Adja meg az elérhetőségét és azt, mikor lenne jó Önnek. Kollégánk hamarosan hívja az időpont egyeztetéséhez.</p>
+      <p class="note">Ha sürgős: <a href="tel:+36706309603" style="color:var(--gold);text-decoration:none;">+36 70 630 9603</a></p>
+    </div>
+    <form id="reqForm" class="reveal" novalidate>
+      <label>Név<input id="rName" type="text" autocomplete="name" required></label>
+      <label>Telefon<input id="rPhone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+      <label>E-mail<input id="rEmail" type="email" autocomplete="email" inputmode="email" required></label>
+      <label>Mikor lenne jó?
+        <select id="rWhen">
+          <option>Mindegy, egyeztessünk</option>
+          <option>Hétköznap délelőtt</option>
+          <option>Hétköznap délután</option>
+          <option>Hétvégén</option>
+          <option>Az ünnepek között</option>
+        </select>
+      </label>
+      <label>Megjegyzés <span>(nem kötelező)</span><textarea id="rMsg" rows="3"></textarea></label>
+      <button type="submit" class="btn" id="rBtn">Megtekintést kérek</button>
+      <div class="r-msg" id="rStatus" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
 <!-- ═══ ZÁRÁS ═══ -->
 <section class="close dark">
   <div class="wrap reveal">
@@ -327,7 +379,7 @@ html.fm nav{max-width:430px;margin:0 auto;}
     <p>Jöjjön el, nézze meg a házat és a Nap lakást élőben. Egyeztessünk egy időpontot még az ünnepek előtt vagy között.</p>
     <div class="btns">
       <a class="btn" href="tel:+36706309603">Hívás · +36 70 630 9603</a>
-      <a class="btn o" href="mailto:hello@szamosmajor.hu?subject=Nap%20lak%C3%A1s%20%E2%80%93%20megtekint%C3%A9st%20k%C3%A9rek%20(NAP31)">E-mail</a>
+      <a class="btn o" href="#megtekintes">Megtekintést kérek</a>
     </div>
     <div class="contact">
       <b>Cintia</b>
@@ -350,7 +402,7 @@ html.fm nav{max-width:430px;margin:0 auto;}
 var CODES=['NAP31'];
 var gate=document.getElementById('gate'),inp=document.getElementById('gCode'),err=document.getElementById('gErr');
 function ok(c){return CODES.indexOf(String(c||'').trim().toUpperCase().replace(/\s+/g,''))>=0;}
-function open(){gate.classList.add('gone');document.body.classList.remove('locked');try{sessionStorage.setItem('napKod','1');}catch(e){}setTimeout(start,200);}
+function open(){gate.classList.add('gone');document.body.classList.remove('locked');try{sessionStorage.setItem('napKod','1');}catch(e){}setTimeout(start,200);if(location.hash){var t=document.querySelector(location.hash);if(t)setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'});},350);}}
 var q=new URLSearchParams(location.search).get('k');
 var seen=false;try{seen=sessionStorage.getItem('napKod')==='1';}catch(e){}
 if(ok(q)||seen){gate.style.transition='none';open();}
@@ -378,6 +430,34 @@ function start(){
   document.querySelectorAll('.reveal,#bar').forEach(function(el){io.observe(el);});
 }
 if(!document.body.classList.contains('locked'))start();
+
+
+/* Megtekintés kérése → ugyanaz a küldőszolgáltatás, mint a főoldal űrlapjáé (email.bacstam.hu → hello@szamosmajor.hu) */
+var EMAIL_API='https://email.bacstam.hu/api/sendemail',OWNER='hello@szamosmajor.hu';
+function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+var rf=document.getElementById('reqForm'),rs=document.getElementById('rStatus'),rb=document.getElementById('rBtn');
+rf.addEventListener('input',function(e){if(e.target.classList)e.target.classList.remove('bad');});
+rf.addEventListener('submit',function(e){
+  e.preventDefault();
+  if(rb.dataset.sent==='1'||rb.dataset.sending==='1')return;
+  var n=document.getElementById('rName'),ph=document.getElementById('rPhone'),em=document.getElementById('rEmail');
+  var name=n.value.trim(),phone=ph.value.trim(),email=em.value.trim(),when=document.getElementById('rWhen').value,msg=document.getElementById('rMsg').value.trim();
+  [n,ph,em].forEach(function(x){x.classList.remove('bad');});
+  var bad=[];
+  if(!name)bad.push(n);
+  if(phone.replace(/\D/g,'').length<7)bad.push(ph);
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))bad.push(em);
+  if(bad.length){bad.forEach(function(x){x.classList.add('bad');});bad[0].focus();rs.className='r-msg err';rs.textContent='Kérjük, adja meg a nevét, telefonszámát és e-mail-címét.';return;}
+  rb.dataset.sending='1';rb.disabled=true;rb.textContent='Küldés…';rs.className='r-msg';rs.textContent='';
+  var rows=[['Név',name],['Telefon',phone],['E-mail',email],['Időpont',when],['Megjegyzés',msg||'—'],['Lakás','Nap – zártkörű ajánlat, 270 M Ft (kód: NAP31)'],['Forrás','szamosmajor.hu/nap-ajanlat']].map(function(r){return '<tr><td style="padding:6px 14px 6px 0;color:#6b6b58;font-size:13px">'+esc(r[0])+'</td><td style="padding:6px 0;color:#111;font-size:14px">'+esc(r[1])+'</td></tr>';}).join('');
+  var ownerHtml='<div style="font-family:Arial,sans-serif"><h2 style="color:#111">Megtekintést kér – Nap lakás (zártkörű ajánlat)</h2><table style="border-collapse:collapse">'+rows+'</table></div>';
+  var custHtml='<div style="font-family:Arial,sans-serif;color:#222"><p>Kedves '+esc(name)+'!</p><p>Köszönjük, hogy megtekintést kért a <b>Szamos | Major</b> Nap lakására. Kollégánk hamarosan hívja az időpont egyeztetéséhez.</p><p>Ha sürgős: +36 70 630 9603</p><p style="color:#6b6b58;font-size:13px">Ez egy automatikus visszaigazolás.</p><p>Üdvözlettel,<br>Szamos | Major</p></div>';
+  fetch(EMAIL_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fromEmail:email,toEmail:OWNER,company:'Szamos | Major',title:'Megtekintés – Nap zártkörű ajánlat',text:ownerHtml,verify:custHtml})})
+  .then(function(res){return res.json().catch(function(){return{};}).then(function(d){if(!res.ok||(d&&d.success===false))throw new Error('x');});})
+  .then(function(){rb.dataset.sent='1';rb.textContent='Elküldve ✓';rs.className='r-msg ok';rs.textContent='Köszönjük! Hamarosan hívjuk az időpont egyeztetéséhez. A visszaigazolást e-mailben is elküldtük.';})
+  .catch(function(){rb.disabled=false;rb.textContent='Megtekintést kérek';rs.className='r-msg err';rs.innerHTML='Nem sikerült elküldeni. Kérjük, hívjon minket: <a href="tel:+36706309603" style="color:inherit">+36 70 630 9603</a>';})
+  .finally(function(){rb.dataset.sending='0';});
+});
 
 /* Nézetváltó: auto / telefon / asztal */
 var vp=document.getElementById('vp'),root=document.documentElement,mode='auto';
