@@ -5,6 +5,7 @@
 <meta name="viewport" id="vp" content="width=device-width, initial-scale=1.0">
 <title>Zártkörű ajánlat – Nap lakás | Szamos | Major</title>
 <meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Zártkörű ajánlat a Szamos | Major Nap lakására, 2026. december 31-ig.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Szamos | Major">
@@ -172,6 +173,7 @@ footer{background:#080d08;padding:30px 48px;display:flex;align-items:center;just
 #reqForm input.bad{border-color:#b5543a;}
 #reqForm .btn{margin-top:6px;cursor:pointer;font-family:'DM Mono',monospace;}
 #reqForm .btn[disabled]{opacity:.6;cursor:default;}
+.r-hi{font-family:'Cormorant Garamond',serif;font-size:1.25rem;line-height:1.35;color:var(--ink);border-left:3px solid var(--ac);padding:4px 0 4px 14px;}
 .r-msg{font-size:.66rem;line-height:1.8;min-height:1.2em;color:var(--stone);}
 .r-msg.ok{color:#3f7a3f;}
 .r-msg.err{color:#b5543a;}
@@ -352,6 +354,7 @@ html.fm nav{max-width:430px;margin:0 auto;}
       <p class="note">Ha sürgős: <a href="tel:+36706309603" style="color:var(--gold);text-decoration:none;">+36 70 630 9603</a></p>
     </div>
     <form id="reqForm" class="reveal" novalidate>
+      <div class="r-hi" id="rHi" hidden></div>
       <label>Név<input id="rName" type="text" autocomplete="name" required></label>
       <label>Telefon<input id="rPhone" type="tel" autocomplete="tel" inputmode="tel" required></label>
       <label>E-mail<input id="rEmail" type="email" autocomplete="email" inputmode="email" required></label>
@@ -458,6 +461,23 @@ rf.addEventListener('submit',function(e){
   .catch(function(){rb.disabled=false;rb.textContent='Megtekintést kérek';rs.className='r-msg err';rs.innerHTML='Nem sikerült elküldeni. Kérjük, hívjon minket: <a href="tel:+36706309603" style="color:inherit">+36 70 630 9603</a>';})
   .finally(function(){rb.dataset.sending='0';});
 });
+
+
+/* Előtöltés a levél linkjéből (?n=név&e=email&t=telefon). Kitöltetlen sablonjelet ({{…}}) figyelmen kívül hagy, és a személyes adatot kiveszi a címsorból. */
+(function(){
+  var u=new URL(location.href),P=u.searchParams,clean=function(v){v=(v||'').trim();return /[{}]/.test(v)?'':v.slice(0,120);};
+  var n=clean(P.get('n')),e=clean(P.get('e')),t=clean(P.get('t'));
+  if(n)document.getElementById('rName').value=n;
+  if(e)document.getElementById('rEmail').value=e;
+  if(t)document.getElementById('rPhone').value=t;
+  if(n||e||t){
+    var hi=document.getElementById('rHi'),first=n?n.split(/\s+/).slice(-1)[0]:'';
+    hi.textContent=(first?'Kedves '+first+'! ':'')+'Az adatait kitöltöttük, csak válassza ki, mikor lenne jó.';
+    hi.hidden=false;
+    ['n','e','t'].forEach(function(k){P.delete(k);});
+    try{history.replaceState(null,'',u.pathname+(P.toString()?'?'+P.toString():'')+u.hash);}catch(x){}
+  }
+})();
 
 /* Nézetváltó: auto / telefon / asztal */
 var vp=document.getElementById('vp'),root=document.documentElement,mode='auto';
