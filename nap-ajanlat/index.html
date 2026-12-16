@@ -128,7 +128,7 @@ figcaption{position:absolute;left:0;bottom:0;font-size:.52rem;letter-spacing:.24
 .gal img{width:100%;height:100%;object-fit:cover;}
 .gal figure.plan img{object-fit:contain;padding:10px;}
 .gal-h{font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);margin-top:12px;}
-.vids{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px;}
+.vids{display:grid;grid-template-columns:1fr;gap:6px;margin-top:6px;max-width:980px;}
 .vids video{width:100%;aspect-ratio:16/9;background:#0a120a;object-fit:cover;display:block;}
 
 /* ═══ HELYSZÍN ═══ */
@@ -159,7 +159,7 @@ footer{background:#080d08;padding:30px 48px;display:flex;align-items:center;just
 
 
 /* ═══ MEGTEKINTÉS ŰRLAP ═══ */
-#megtekintes{scroll-margin-top:70px;}
+#erdekel{scroll-margin-top:70px;}
 .req{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start;}
 .req h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.12;}
 .req h2 em{font-style:italic;color:var(--ac);filter:brightness(.8);}
@@ -264,7 +264,7 @@ html.fm nav{max-width:430px;margin:0 auto;}
       <p>Elkezdődött a homlokzat, és a ház már most gyönyörű. Ebből az alkalomból a Nap lakást egyedi áron kínáljuk azoknak, akik már érdeklődtek a Szamos | Major iránt. Az ajánlat egyetlen lakásra szól, és 2026. december 31-ig érvényes.</p>
       <p class="note">A XII. kerületben az új építésű lakások átlagos négyzetméterára 2026 első negyedévében 3 millió Ft felett volt (forrás: economx.hu, 2026. április).</p>
       <div class="btns">
-        <a class="btn" href="#megtekintes">Megtekintést kérek</a>
+        <a class="btn" href="#erdekel">Érdekel</a>
         <a class="btn o" href="tel:+36706309603">Hívás · +36 70 630 9603</a>
       </div>
     </div>
@@ -322,7 +322,6 @@ html.fm nav{max-width:430px;margin:0 auto;}
     <div class="lbl">A lakás filmen</div>
     <div class="vids reveal">
       <video controls playsinline preload="none" poster="/video/nap-1.jpg"><source src="/video/nap-1.mp4" type="video/mp4"></video>
-      <video controls playsinline preload="none" poster="/video/nap-2.jpg"><source src="/video/nap-2.mp4" type="video/mp4"></video>
     </div>
   </div>
 </section>
@@ -344,31 +343,31 @@ html.fm nav{max-width:430px;margin:0 auto;}
   </div>
 </section>
 
-<!-- ═══ MEGTEKINTÉS KÉRÉSE ═══ -->
-<section class="sec" id="megtekintes">
+<!-- ═══ ÉRDEKLŐDÉS ═══ -->
+<section class="sec" id="erdekel">
   <div class="wrap req">
     <div class="reveal">
-      <div class="lbl">Megtekintés</div>
-      <h2>Kérjen időpontot,<br><em>visszahívjuk.</em></h2>
-      <p>Adja meg az elérhetőségét és azt, mikor lenne jó Önnek. Kollégánk hamarosan hívja az időpont egyeztetéséhez.</p>
+      <div class="lbl">Érdekli?</div>
+      <h2>Ez az ár december 31-ig él.<br><em>Ha érdekli, most jelezze.</em></h2>
+      <p>Egyetlen lakásról van szó: aki előbb jelez, azzal kezdjük az egyeztetést. Adja meg, mikor hívhatjuk, és telefonon mindent megbeszélünk: a részleteket, a fizetést és a megtekintést.</p>
       <p class="note">Ha sürgős: <a href="tel:+36706309603" style="color:var(--gold);text-decoration:none;">+36 70 630 9603</a></p>
     </div>
     <form id="reqForm" class="reveal" novalidate>
       <div class="r-hi" id="rHi" hidden></div>
       <label>Név<input id="rName" type="text" autocomplete="name" required></label>
-      <label>Telefon<input id="rPhone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+      <label>Telefon<input id="rPhone" type="tel" data-telefon required></label>
       <label>E-mail<input id="rEmail" type="email" autocomplete="email" inputmode="email" required></label>
-      <label>Mikor lenne jó?
+      <label>Mikor hívhatjuk?
         <select id="rWhen">
-          <option>Mindegy, egyeztessünk</option>
-          <option>Hétköznap délelőtt</option>
-          <option>Hétköznap délután</option>
+          <option>Bármikor</option>
+          <option>Délelőtt</option>
+          <option>Délután</option>
+          <option>Munkaidő után</option>
           <option>Hétvégén</option>
-          <option>Az ünnepek között</option>
         </select>
       </label>
       <label>Megjegyzés <span>(nem kötelező)</span><textarea id="rMsg" rows="3"></textarea></label>
-      <button type="submit" class="btn" id="rBtn">Megtekintést kérek</button>
+      <button type="submit" class="btn" id="rBtn">Érdekel</button>
       <div class="r-msg" id="rStatus" aria-live="polite"></div>
     </form>
   </div>
@@ -379,10 +378,10 @@ html.fm nav{max-width:430px;margin:0 auto;}
   <div class="wrap reveal">
     <div class="lbl" style="justify-content:center;">Zártkörű ajánlat</div>
     <h2>270 M Ft,<br><em>december 31-ig.</em></h2>
-    <p>Jöjjön el, nézze meg a házat és a Nap lakást élőben. Egyeztessünk egy időpontot még az ünnepek előtt vagy között.</p>
+    <p>Egyetlen lakás, egyetlen ár, egy határidő. Ha érdekli, jelezzen, és telefonon mindent megbeszélünk.</p>
     <div class="btns">
       <a class="btn" href="tel:+36706309603">Hívás · +36 70 630 9603</a>
-      <a class="btn o" href="#megtekintes">Megtekintést kérek</a>
+      <a class="btn o" href="#erdekel">Érdekel</a>
     </div>
     <div class="contact">
       <b>Cintia</b>
@@ -400,6 +399,7 @@ html.fm nav{max-width:430px;margin:0 auto;}
   <button data-v="auto">Auto</button><button data-v="m">Telefon</button><button data-v="d">Asztal</button>
 </div>
 
+<script src="/js/telefon.js"></script>
 <script>
 (function(){
 var CODES=['NAP31'];
@@ -448,17 +448,18 @@ rf.addEventListener('submit',function(e){
   [n,ph,em].forEach(function(x){x.classList.remove('bad');});
   var bad=[];
   if(!name)bad.push(n);
-  if(phone.replace(/\D/g,'').length<7)bad.push(ph);
+  if(!window.telefonOk||!telefonOk(phone))bad.push(ph);
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))bad.push(em);
-  if(bad.length){bad.forEach(function(x){x.classList.add('bad');});bad[0].focus();rs.className='r-msg err';rs.textContent='Kérjük, adja meg a nevét, telefonszámát és e-mail-címét.';return;}
+  if(bad.length){bad.forEach(function(x){x.classList.add('bad');});bad[0].focus();rs.className='r-msg err';rs.textContent='Kérjük, adja meg a nevét, a teljes telefonszámát és az e-mail-címét.';return;}
   rb.dataset.sending='1';rb.disabled=true;rb.textContent='Küldés…';rs.className='r-msg';rs.textContent='';
-  var rows=[['Név',name],['Telefon',phone],['E-mail',email],['Időpont',when],['Megjegyzés',msg||'—'],['Lakás','Nap – zártkörű ajánlat, 270 M Ft (kód: NAP31)'],['Forrás','szamosmajor.hu/nap-ajanlat']].map(function(r){return '<tr><td style="padding:6px 14px 6px 0;color:#6b6b58;font-size:13px">'+esc(r[0])+'</td><td style="padding:6px 0;color:#111;font-size:14px">'+esc(r[1])+'</td></tr>';}).join('');
-  var ownerHtml='<div style="font-family:Arial,sans-serif"><h2 style="color:#111">Megtekintést kér – Nap lakás (zártkörű ajánlat)</h2><table style="border-collapse:collapse">'+rows+'</table></div>';
-  var custHtml='<div style="font-family:Arial,sans-serif;color:#222"><p>Kedves '+esc(name)+'!</p><p>Köszönjük, hogy megtekintést kért a <b>Szamos | Major</b> Nap lakására. Kollégánk hamarosan hívja az időpont egyeztetéséhez.</p><p>Ha sürgős: +36 70 630 9603</p><p style="color:#6b6b58;font-size:13px">Ez egy automatikus visszaigazolás.</p><p>Üdvözlettel,<br>Szamos | Major</p></div>';
-  fetch(EMAIL_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fromEmail:email,toEmail:OWNER,company:'Szamos | Major',title:'Megtekintés – Nap zártkörű ajánlat',text:ownerHtml,verify:custHtml})})
+  phone=telefonFormaz(phone);ph.value=phone;
+  var rows=[['Név',name],['Telefon',phone],['E-mail',email],['Mikor hívható',when],['Megjegyzés',msg||'—'],['Lakás','Nap – zártkörű ajánlat, 270 M Ft (kód: NAP31)'],['Forrás','szamosmajor.hu/nap-ajanlat']].map(function(r){return '<tr><td style="padding:6px 14px 6px 0;color:#6b6b58;font-size:13px">'+esc(r[0])+'</td><td style="padding:6px 0;color:#111;font-size:14px">'+esc(r[1])+'</td></tr>';}).join('');
+  var ownerHtml='<div style="font-family:Arial,sans-serif"><h2 style="color:#111">ÉRDEKLŐDŐ – Nap lakás, zártkörű ajánlat. Hívjuk vissza!</h2><table style="border-collapse:collapse">'+rows+'</table></div>';
+  var custHtml='<div style="font-family:Arial,sans-serif;color:#222"><p>Kedves '+esc(name)+'!</p><p>Köszönjük, hogy jelezte érdeklődését a <b>Szamos | Major</b> Nap lakása iránt. Kollégánk hamarosan hívja, és telefonon mindent megbeszélünk.</p><p>Ha sürgős: +36 70 630 9603</p><p style="color:#6b6b58;font-size:13px">Ez egy automatikus visszaigazolás.</p><p>Üdvözlettel,<br>Szamos | Major</p></div>';
+  fetch(EMAIL_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fromEmail:email,toEmail:OWNER,company:'Szamos | Major',title:'Érdeklődő – Nap zártkörű ajánlat',text:ownerHtml,verify:custHtml})})
   .then(function(res){return res.json().catch(function(){return{};}).then(function(d){if(!res.ok||(d&&d.success===false))throw new Error('x');});})
-  .then(function(){rb.dataset.sent='1';rb.textContent='Elküldve ✓';rs.className='r-msg ok';rs.textContent='Köszönjük! Hamarosan hívjuk az időpont egyeztetéséhez. A visszaigazolást e-mailben is elküldtük.';})
-  .catch(function(){rb.disabled=false;rb.textContent='Megtekintést kérek';rs.className='r-msg err';rs.innerHTML='Nem sikerült elküldeni. Kérjük, hívjon minket: <a href="tel:+36706309603" style="color:inherit">+36 70 630 9603</a>';})
+  .then(function(){rb.dataset.sent='1';rb.textContent='Elküldve ✓';rs.className='r-msg ok';rs.textContent='Köszönjük! Hamarosan hívjuk, és telefonon mindent megbeszélünk. A visszaigazolást e-mailben is elküldtük.';})
+  .catch(function(){rb.disabled=false;rb.textContent='Érdekel';rs.className='r-msg err';rs.innerHTML='Nem sikerült elküldeni. Kérjük, hívjon minket: <a href="tel:+36706309603" style="color:inherit">+36 70 630 9603</a>';})
   .finally(function(){rb.dataset.sending='0';});
 });
 
@@ -469,10 +470,10 @@ rf.addEventListener('submit',function(e){
   var n=clean(P.get('n')),e=clean(P.get('e')),t=clean(P.get('t'));
   if(n)document.getElementById('rName').value=n;
   if(e)document.getElementById('rEmail').value=e;
-  if(t)document.getElementById('rPhone').value=t;
+  if(t)document.getElementById('rPhone').value=(window.telefonFormaz?telefonFormaz(t):t);
   if(n||e||t){
     var hi=document.getElementById('rHi'),first=n?n.split(/\s+/).slice(-1)[0]:'';
-    hi.textContent=(first?'Kedves '+first+'! ':'')+'Az adatait kitöltöttük, csak válassza ki, mikor lenne jó.';
+    hi.textContent=(first?'Kedves '+first+'! ':'')+'Az adatait kitöltöttük, csak válassza ki, mikor hívhatjuk.';
     hi.hidden=false;
     ['n','e','t'].forEach(function(k){P.delete(k);});
     try{history.replaceState(null,'',u.pathname+(P.toString()?'?'+P.toString():'')+u.hash);}catch(x){}

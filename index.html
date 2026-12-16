@@ -346,6 +346,7 @@ footer{flex-wrap:wrap;}
   .sold-ribbon{top:28px;right:-58px;font-size:.55rem;}
 }
 </style>
+<script src="/js/telefon.js" defer></script>
 </head>
 <body>
 
@@ -619,7 +620,7 @@ footer{flex-wrap:wrap;}
     <div class="c-form reveal d2">
       <div class="form-row">
         <div class="f-field"><label for="fn">Neve</label><input id="fn" type="text" placeholder="Kovács László"></div>
-        <div class="f-field"><label for="ft">Telefon</label><input id="ft" type="tel" placeholder="+36 XX XXX XXXX"></div>
+        <div class="f-field"><label for="ft">Telefon</label><input id="ft" type="tel" data-telefon placeholder="+36 30 123 4567"></div>
       </div>
       <div class="f-field"><label for="fe">E-mail</label><input id="fe" type="email" placeholder="kovacs@email.hu"></div>
       <div class="f-field">
@@ -802,7 +803,8 @@ document.getElementById('sendBtn').addEventListener('click',async()=>{
   const b=document.getElementById('sendBtn');
   const span=b.querySelector('span');
   const name=document.getElementById('fn').value.trim();
-  const phone=document.getElementById('ft').value.trim();
+  let phone=document.getElementById('ft').value.trim();
+  if(window.telefonUres&&telefonUres(phone))phone='';else if(window.telefonFormaz)phone=telefonFormaz(phone);
   const email=document.getElementById('fe').value.trim();
   const apt=document.getElementById('fa').value.trim();
   const msg=document.getElementById('fm').value.trim();
