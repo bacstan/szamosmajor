@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="/js/nyito.js" data-mindig></script>
+<title>Áldott, békés karácsonyt! – Szamos | Major</title>
+<meta name="description" content="Négy fény – a Szamos | Major karácsonyi filmje. 2026 karácsonya.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://szamosmajor.hu/karacsony/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230e160e'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23c9a84c' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Szamos | Major">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:title" content="Áldott, békés karácsonyt!">
+<meta property="og:description" content="Négy fény – a Szamos | Major karácsonyi filmje (1 perc).">
+<meta property="og:url" content="https://szamosmajor.hu/karacsony/">
+<meta property="og:image" content="https://szamosmajor.hu/karacsony/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0e160e;color:#f5f0e6;font-family:'Cormorant Garamond',Georgia,serif;min-height:100vh;min-height:100svh;-webkit-font-smoothing:antialiased}
+main{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 30%}
+main::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(10,15,12,.94) 0%,rgba(10,15,12,.72) 34%,rgba(10,15,12,0) 70%)}
+.t{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto;padding:0 40px 64px}
+h1{font-weight:400;font-size:clamp(2.7rem,6.4vw,5rem);line-height:1.04;letter-spacing:-.005em;text-wrap:balance}
+h1 em{font-style:italic}
+p{font-size:clamp(1.2rem,1.7vw,1.4rem);line-height:1.45;margin-top:18px;max-width:34em;color:rgba(245,240,230,.9)}
+.g{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.g a,.g button{font:500 1.2rem/1 'Cormorant Garamond',Georgia,serif;min-height:52px;padding:0 26px;display:inline-flex;align-items:center;border-radius:999px;text-decoration:none;cursor:pointer;border:1px solid rgba(245,240,230,.45);background:transparent;color:#f5f0e6;transition:background .25s,border-color .25s}
+.g .fo{background:#f5f0e6;border-color:#f5f0e6;color:#1c1c14}
+.g a:hover,.g button:hover{border-color:#f5f0e6;background:rgba(245,240,230,.12)}.g .fo:hover{background:#fff;color:#1c1c14}
+.g a:focus-visible,.g button:focus-visible{outline:2px solid #e7c98a;outline-offset:3px}
+small{display:block;margin-top:26px;font-size:1rem;color:rgba(245,240,230,.72)}
+@media(max-width:640px){.t{padding:0 24px 40px}.g a,.g button{flex:1 1 100%;justify-content:center}}
+</style>
+</head>
+<body>
+<main>
+  <picture><source media="(orientation: portrait)" srcset="img/fa-allo.jpg"><img src="img/fa-fekvo.jpg" alt="A Szamos | Major villa havas estén, a ház előtt kivilágított karácsonyfával (látványterv)"></picture>
+  <div class="t">
+    <h1>Áldott, békés karácsonyt<br><em>és fényben gazdag új esztendőt!</em></h1>
+    <p>Köszönjük, hogy idén velünk tartott. Szeretettel: a Szamos | Major csapata</p>
+    <div class="g"><button type="button" class="fo" id="ujra">Újra megnézem a filmet</button><a href="/katalogus/">Megnézem a lakásokat</a></div>
+    <small>2026 karácsonya · A képek látványtervek.</small>
+  </div>
+</main>
+<script>document.getElementById('ujra').addEventListener('click',function(){var u=new URL(location.href);u.searchParams.set('film','1');u.hash='';location.href=u.toString();});</script>
+</body>
+</html>
