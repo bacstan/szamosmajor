@@ -269,7 +269,8 @@ function show(i,dir=1){
   strip.querySelectorAll('.g-th').forEach(t=>{
     const on=+t.dataset.i===gi;
     t.classList.toggle('on',on);
-    if(on)t.scrollIntoView({behavior:'smooth',block:'nearest',inline:'nearest'});
+    // csak a bélyegkép-csíkot görgetjük, az oldalt nem (a scrollIntoView betöltéskor lerántotta az egész oldalt a galériához)
+    if(on)strip.scrollBy({left:(t.getBoundingClientRect().left-strip.getBoundingClientRect().left)-(strip.clientWidth-t.clientWidth)/2,behavior:'smooth'});
   });
 }
 function step(d){
