@@ -98,11 +98,12 @@ V.addEventListener('timeupdate',function(){
 V.addEventListener('ended',function(){zar('vegig');});
 V.addEventListener('error',function(){if(!vege&&V.getAttribute('src'))zar('betoltes');});
 D.addEventListener('keydown',gomb,true);addEventListener('resize',at);
-/* ha lassú a net: 8 másodpercig várunk az indulásra, 10-et egy megakadásnál, aztán jön az oldal */
+/* ha lassú a net: 8 másodpercig várunk az indulásra, 10-et egy megakadásnál, aztán jön az oldal; a filmoldalon (data-mindig), ahová kifejezetten a filmért jönnek, 20-20 másodpercig */
+var varInd=mindig?20:8,varMeg=mindig?20:10;
 var utolso=0,all=0;zart=setInterval(function(){
   if(D.hidden)return;
   if(elindult&&V.paused&&!V.ended)indit();
-  if(V.currentTime===utolso){if(++all>=(elindult?10:8))zar('lassu');}else{all=0;utolso=V.currentTime;}
+  if(V.currentTime===utolso){if(++all>=(elindult?varMeg:varInd))zar('lassu');}else{all=0;utolso=V.currentTime;}
 },1000);
 D.addEventListener('visibilitychange',function(){if(vege)return;if(D.hidden)V.pause();else indit();});
 at();indit();
