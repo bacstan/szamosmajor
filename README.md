@@ -29,7 +29,3 @@ Boglár 109 M Ft · Nap 300 M Ft (350 áthúzva) · Harmat ELADVA · Lomb 365 M 
 ## Új kép hozzáadása
 
 A kép Drive-azonosítóját fel kell venni a `scripts/kepek.txt` végére. A mentés után a GitHub Action letölti és a tárolóba teszi.
-
-## Karácsonyi nyitófilm · 2026. december 22. (csak a `teszt` ágon, élesítés Tamás jóváhagyása után)
-
-Az oldal a LightLoft karácsonyi filmjével indul: telefonon az álló, gépen a fekvő film jön, bármikor kihagyható, látogatónként naponta egyszer. 2027. 01. 06. után magától megszűnik. A `film/` mappa a `bacstan/lightloft` tárból másolt (`public/film/`), a mérés is oda megy (lightloft.hu/api/film, névtelen). Próba: `?film=1` mindig indítja, `?film=0` sosem.
