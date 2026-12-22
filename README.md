@@ -17,7 +17,7 @@ A Szamos | Major projekt weboldala. Sima statikus oldal, build lépés nincs.
 
 ## Árak (csak a katalógusban szerepelnek)
 
-Boglár 109 M Ft · Nap 300 M Ft (350 áthúzva) · Harmat ELADVA · Lomb 365 M Ft · átadás 2027 Q1
+Boglár 109 M Ft · Nap 300 M Ft (350 áthúzva) · Harmat ELADVA · Lomb 365 M Ft · átadás 2027 Q2
 
 ## Élesítés Vercelen
 
